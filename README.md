@@ -8,7 +8,7 @@
 
 <br>
 
-![144 free credentials](https://img.shields.io/badge/Free%20Credentials-144-blueviolet?style=for-the-badge&logo=academia&logoColor=white)
+![155 free credentials](https://img.shields.io/badge/Free%20Credentials-155-blueviolet?style=for-the-badge&logo=academia&logoColor=white)
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-December%202026-brightgreen?style=for-the-badge&logo=googlecalendar&logoColor=white)
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-ff69b4?style=for-the-badge&logo=github&logoColor=white)
 ![Awesome](https://img.shields.io/badge/Awesome-%E2%9C%94-orange?style=for-the-badge)
@@ -32,13 +32,13 @@ Every shelf lists the award you can earn at no charge. Some providers also sell 
 | 2 | [🧠 Machine Learning & Deep Learning](#2-machine-learning--deep-learning) | 17 |
 | 3 | [📊 Data Science & Big Data](#3-data-science--big-data) | 17 |
 | 4 | [📈 Data Analytics & Visualization](#4-data-analytics--visualization) | 13 |
-| 5 | [💻 Programming & Software Development](#5-programming--software-development) | 15 |
-| 6 | [🌐 Web Development](#6-web-development-front-end--back-end) | 14 |
+| 5 | [💻 Programming & Software Development](#5-programming--software-development) | 18 |
+| 6 | [🌐 Web Development](#6-web-development-front-end--back-end) | 15 |
 | 7 | [☁️ Cloud Computing](#7-cloud-computing-azure-aws-google-cloud) | 12 |
 | 8 | [🔐 Cybersecurity & Ethical Hacking](#8-cybersecurity--ethical-hacking) | 12 |
-| 9 | [⚙️ DevOps & SRE](#9-devops--site-reliability-engineering-sre) | 13 |
-| 10 | [📱 Mobile App Development](#10-mobile-app-development) | 10 |
-| ✨ | [🌟 Bonus: Anthropic & Agentic AI](#bonus-anthropic-ai--agentic-workflows) | 11 |
+| 9 | [⚙️ DevOps & SRE](#9-devops--site-reliability-engineering-sre) | 14 |
+| 10 | [📱 Mobile App Development](#10-mobile-app-development) | 13 |
+| ✨ | [🌟 Bonus: Anthropic & Agentic AI](#bonus-anthropic-ai--agentic-workflows) | 14 |
 | 📖 | [Provider Legend](#provider-legend) | — |
 | 💡 | [Pro-Tip · Exam discounts and student offers](#exam-discounts-and-student-offers) | — |
 
@@ -268,6 +268,9 @@ For Google Analytics, sign in to Skillshop and pass the [certification assessmen
 | 🟣 Harvard CS50 | [Introduction to Computer Science](https://cs50.harvard.edu/x/) | 🟢 Beginner | 11 wk | [Certificate](https://cs50.harvard.edu/x/certificate/) |
 | 💠 freeCodeCamp | [Python Programming Fundamentals](https://www.freecodecamp.org/learn/python-programming-fundamentals) | 🟢 Beginner | — | [Certification](https://www.freecodecamp.org/news/christmas-presents-from-the-freecodecamp-community-to-help-you-crush-it-in-2027/) |
 | 💠 freeCodeCamp + 🟩 Microsoft | [Foundational C# with Microsoft](https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft) | 🟢 Beginner | 35h | [Certification](https://www.freecodecamp.org/news/free-microsoft-c-sharp-certification) |
+| 🟩 Microsoft Learn | [Introduction to Git](https://learn.microsoft.com/en-us/training/modules/intro-to-git/) | 🟢 Beginner | 1h 26m | [Badge](https://learn.microsoft.com/en-us/training/support/faq) |
+| 🟣 Harvard CS50 | [Computer Science for Business](https://cs50.harvard.edu/business/) | 🟢 Beginner | 9 wk | [Certificate](https://cs50.harvard.edu/business/certificate/) |
+| 🟣 Harvard CS50 | [Computer Science for Lawyers](https://cs50.harvard.edu/law/) | 🟢 Beginner | 10 wk | [Certificate](https://cs50.harvard.edu/law/certificate/) |
 | 🔘 Helsinki | [Full Stack Open: TypeScript](https://courses.mooc.fi/org/uh-cs/courses/full-stack-open-typescript) | 🟡 Intermediate | — | [Certificate](https://fullstackopen.com/en/part0/general_info/) |
 | 🔴 Cisco | [Python Essentials 2](https://www.netacad.com/courses/python-essentials-2?courseLang=en-US) | 🟡 Intermediate | 40h | [Badge](https://www.credly.com/org/cisco/badge/python-essentials-2) |
 | 💠 freeCodeCamp | [Data Structures and Algorithms with Python](https://www.freecodecamp.org/learn/algorithms-and-data-structures) | 🟡 Intermediate | — | [Certification](https://www.freecodecamp.org/news/christmas-presents-from-the-freecodecamp-community-to-help-you-crush-it-in-2027/) |
@@ -290,6 +293,7 @@ For C#, [complete six Microsoft Learn paths and pass the freeCodeCamp exam](http
 | 💠 freeCodeCamp | [Web Design with HTML, CSS, and JavaScript](https://www.freecodecamp.org/learn/html-css-javascript) | 🟢 Beginner | — | [Certification](https://www.freecodecamp.org/news/christmas-presents-from-the-freecodecamp-community-to-help-you-crush-it-in-2027/) |
 | 🟩 Microsoft Learn | [Build web apps with Blazor](https://learn.microsoft.com/en-us/training/paths/build-web-apps-with-blazor/) | 🟢 Beginner | 4h 22m | [Trophy](https://learn.microsoft.com/en-us/training/support/faq) |
 | 🟩 Microsoft Learn | [Build web apps with ASP.NET Core for beginners](https://learn.microsoft.com/en-us/training/paths/aspnet-core-web-app/) | 🟢 Beginner | 3h | [Trophy](https://learn.microsoft.com/en-us/training/support/faq) |
+| 🟩 Microsoft Learn | [Learn the basics of web accessibility](https://learn.microsoft.com/en-us/training/modules/web-development-101-accessibility/) | 🟢 Beginner | 15m | [Badge](https://learn.microsoft.com/en-us/training/support/faq) |
 | 🔘 Helsinki | [Full Stack Open](https://fullstackopen.com/en/) | 🟡 Intermediate | — | [Certificate](https://fullstackopen.com/en/part0/general_info/) |
 | 🔘 Helsinki | [Full Stack Open: GraphQL](https://courses.mooc.fi/org/uh-cs/courses/full-stack-open-graphql) | 🟡 Intermediate | — | [Certificate](https://fullstackopen.com/en/part0/general_info/) |
 | 🔘 Helsinki | [Full Stack Open: Relational databases](https://courses.mooc.fi/org/uh-cs/courses/full-stack-open-relational-databases) | 🟡 Intermediate | — | [Certificate](https://fullstackopen.com/en/part0/general_info/) |
@@ -367,6 +371,7 @@ For [Fortinet NSE 1, 2, and 3](https://helpdesk.training.fortinet.com/support/so
 | 🟧 AWS Educate | [Getting Started with Cloud Operations](https://awseducate.instructure.com/courses/889) | 🟢 Beginner | — | [Badge](https://www.credly.com/org/amazon-web-services/badge/aws-educate-getting-started-with-cloud-ops-training) |
 | 🟩 Microsoft Learn | [Automate development tasks by using GitHub Actions](https://learn.microsoft.com/en-us/training/modules/github-actions-automate-tasks/) | 🟢 Beginner | 49m | [Badge](https://learn.microsoft.com/en-us/training/support/faq) |
 | 🟩 Microsoft Learn | [Build continuous integration workflows by using GitHub Actions](https://learn.microsoft.com/en-us/training/modules/github-actions-ci/) | 🟢 Beginner | 1h 21m | [Badge](https://learn.microsoft.com/en-us/training/support/faq) |
+| 🟩 Microsoft Learn | [Introduction to GitHub](https://learn.microsoft.com/en-us/training/modules/introduction-to-github/) | 🟢 Beginner | 1h 38m | [Badge](https://learn.microsoft.com/en-us/training/support/faq) |
 | 🔘 Helsinki | [Full Stack Open: CI/CD](https://courses.mooc.fi/org/uh-cs/courses/full-stack-open-continuous-integration) | 🟡 Intermediate | — | [Certificate](https://fullstackopen.com/en/part0/general_info/) |
 | 🔘 Helsinki | [Full Stack Open: Containers](https://courses.mooc.fi/org/uh-cs/courses/full-stack-open-containers) | 🟡 Intermediate | — | [Certificate](https://fullstackopen.com/en/part0/general_info/) |
 | 🟨 Google MLCC | [Production ML Systems](https://developers.google.com/machine-learning/crash-course/production-ml-systems) | 🟡 Intermediate | 1h 10m | [Badge](https://developers.google.com/machine-learning/crash-course/production-ml-systems/test-your-knowledge) |
@@ -397,6 +402,9 @@ For the Linux badges, enroll through Cisco Networking Academy. [NDG’s standalo
 | 🟨 Google | [Architecture and state](https://developer.android.com/courses/pathways/jetpack-compose-for-android-developers-3) | 🟡 Intermediate | — | [Badge](https://developers.google.com/profile/help/badges) |
 | 🟨 Google | [Material Design for Flutter](https://developers.google.com/learn/pathways/mdc-flutter) | 🟡 Intermediate | — | [Badge](https://developers.google.com/profile/help/badges) |
 | 🟨 Google | [Build engaging cross-platform experiences with Firebase and Flutter](https://developers.google.com/learn/pathways/firebase-flutter-realtime) | 🟡 Intermediate | — | [Badge](https://developers.google.com/profile/help/badges) |
+| 🟨 Google | [Navigation in Jetpack Compose](https://developer.android.com/courses/pathways/android-basics-compose-unit-4-pathway-2) | 🟡 Intermediate | 6h | [Badge](https://developers.google.com/profile/help/badges) |
+| 🟨 Google | [Adapt for different screen sizes](https://developer.android.com/courses/pathways/android-basics-compose-unit-4-pathway-3) | 🟡 Intermediate | 13h | [Badge](https://developers.google.com/profile/help/badges) |
+| 🟨 Google | [Use Room for data persistence](https://developer.android.com/courses/pathways/android-basics-compose-unit-6-pathway-2) | 🟡 Intermediate | 6h | [Badge](https://developers.google.com/profile/help/badges) |
 
 > **Quick Hub Access** · [🟨 Android](https://developer.android.com/courses) · [🟨 Google pathways](https://developers.google.com/learn/pathways) · [🟩 Microsoft Learn](https://learn.microsoft.com/en-us/training/browse/) · [🔘 Helsinki](https://www.mooc.fi/en/)
 
@@ -416,6 +424,9 @@ For [Google developer badges](https://developers.google.com/profile/help/badges)
 | 🧡 Anthropic | [AI Fluency for students](https://academy.claude.com/courses/ai-fluency-for-students) | 🟢 Beginner | 3h | [Badge](https://academy.claude.com/help/faq) |
 | 🧡 Anthropic | [AI Fluency for educators](https://academy.claude.com/courses/ai-fluency-for-educators) | 🟢 Beginner | 1h 30m | [Badge](https://academy.claude.com/help/faq) |
 | 🧡 Anthropic | [Building effective human-agent teams (beta)](https://academy.claude.com/courses/building-effective-human-agent-teams) | 🟢 Beginner | 45m | [Badge](https://academy.claude.com/help/faq) |
+| 🧡 Anthropic | [AI Fluency for creative work](https://academy.claude.com/courses/ai-fluency-for-creative-work) | 🟢 Beginner | 5h | [Badge](https://academy.claude.com/help/faq) |
+| 🧡 Anthropic | [AI Fluency for small businesses](https://academy.claude.com/courses/ai-fluency-for-small-businesses) | 🟢 Beginner | 3h 30m | [Badge](https://academy.claude.com/help/faq) |
+| 🧡 Anthropic | [AI Fluency for nonprofits](https://academy.claude.com/courses/ai-fluency-for-nonprofits) | 🟢 Beginner | 4h | [Badge](https://academy.claude.com/help/faq) |
 | 🧡 Anthropic | [AI Fluency for builders](https://academy.claude.com/courses/ai-fluency-for-builders) | 🟡 Intermediate | 3h | [Badge](https://academy.claude.com/help/faq) |
 | 🧡 Anthropic | [Build an MCP server](https://academy.claude.com/courses/build-an-mcp-server) | 🟡 Intermediate | 2h 30m | [Badge](https://academy.claude.com/help/faq) |
 | 🧡 Anthropic | [Introduction to evals](https://academy.claude.com/courses/introduction-to-evals) | 🟡 Intermediate | 1h | [Badge](https://academy.claude.com/help/faq) |
