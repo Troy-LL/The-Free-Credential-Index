@@ -4,7 +4,7 @@
 
 Find tech courses that offer a free certificate, badge, or learning trophy.
 
-![133 listings](https://img.shields.io/badge/Listings-133-blueviolet?style=for-the-badge&logo=academia&logoColor=white)
+![135 listings](https://img.shields.io/badge/Listings-135-blueviolet?style=for-the-badge&logo=academia&logoColor=white)
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-September%202026-brightgreen?style=for-the-badge&logo=googlecalendar&logoColor=white)
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-ff69b4?style=for-the-badge&logo=github&logoColor=white)
 </div>
@@ -24,7 +24,7 @@ Find tech courses that offer a free certificate, badge, or learning trophy.
 | 5 | [💻 Programming & Software Development](#5-programming--software-development) | 15 |
 | 6 | [🌐 Web Development](#6-web-development-front-end--back-end) | 14 |
 | 7 | [☁️ Cloud Computing](#7-cloud-computing-azure-aws-google-cloud) | 12 |
-| 8 | [🔐 Cybersecurity & Ethical Hacking](#8-cybersecurity--ethical-hacking) | 10 |
+| 8 | [🔐 Cybersecurity & Ethical Hacking](#8-cybersecurity--ethical-hacking) | 12 |
 | 9 | [⚙️ DevOps & SRE](#9-devops--site-reliability-engineering-sre) | 10 |
 | 10 | [📱 Mobile App Development](#10-mobile-app-development) | 10 |
 | ✨ | [🌟 Bonus: Anthropic & Agentic AI](#bonus-anthropic-ai--agentic-workflows) | 5 |
@@ -269,20 +269,24 @@ Choose a [current freeCodeCamp exam](https://www.freecodecamp.org/news/christmas
 
 ## 8. Cybersecurity & Ethical Hacking
 
-| Provider | Certification Name | Difficulty | Est. Time | 🔗 Link |
-| :--- | :--- | :---: | :---: | :--- |
-| 🔴 Cisco | Intro to Cybersecurity | 🟢 Beginner | 15h | [netacad.com](https://www.netacad.com/courses/introduction-to-cybersecurity) |
-| 🔴 Cisco | Cybersecurity Essentials | 🟡 Intermediate | 30h | [netacad.com](https://www.netacad.com/courses/cybersecurity-essentials) |
-| 🔘 Fortinet | Info Security Awareness (NSE 1) | 🟢 Beginner | 2h | [training.fortinet.com](https://training.fortinet.com/local/staticpage/view.php?page=library_information-security-awareness) |
-| 🔘 Fortinet | Evolution of Cybersecurity (NSE 2) | 🟡 Intermediate | 4h | [training.fortinet.com](https://training.fortinet.com/local/staticpage/view.php?page=library_the-evolution-of-cybersecurity) |
-| 🔴 Cisco | Endpoint Security | 🟡 Intermediate | 27h | [netacad.com](https://www.netacad.com/courses/endpoint-security) |
-| 🔴 Cisco | Network Defense | 🟡 Intermediate | 27h | [netacad.com](https://www.netacad.com/courses/network-defense) |
-| 🔴 Cisco | Cyber Threat Management | 🔴 Advanced | 16h | [netacad.com](https://www.netacad.com/courses/cyber-threat-management) |
-| 🟩 MS | Security, Compliance & Identity Concepts | 🟢 Beginner | 5h | [learn.microsoft.com](https://learn.microsoft.com/en-us/training/paths/describe-concepts-of-security-compliance-identity/) |
-| 🔴 Cisco | Ethical Hacker | 🔴 Advanced | 70h | [netacad.com](https://www.netacad.com/courses/ethical-hacker?courseLang=en-US) |
-| 🟩 MS | Introduction to Microsoft Security Solutions | 🟢 Beginner | 5h | [learn.microsoft.com](https://learn.microsoft.com/en-us/training/paths/describe-capabilities-of-microsoft-security-solutions/) |
+For [Fortinet NSE 1, 2, and 3](https://helpdesk.training.fortinet.com/support/solutions/articles/73000524101-are-all-courses-available-online-), pass the online exam included in each free course. Each certification lasts two years.
 
-> **Quick Hub Access:** [🟩 Microsoft](https://learn.microsoft.com/en-us/training/browse/) · [🔴 Cisco](https://www.netacad.com/catalogs/learn) · [🔘 Fortinet](https://training.fortinet.com/)
+| Course or path | Provider | Free award | Level | Time |
+| :--- | :--- | :--- | :--- | ---: |
+| [Introduction to Cybersecurity](https://www.netacad.com/courses/introduction-to-cybersecurity?courseLang=en-US) | Cisco | [Badge](https://www.credly.com/org/cisco/badge/introduction-to-cybersecurity) | Beginner | 6h |
+| [Endpoint Security](https://www.netacad.com/courses/endpoint-security?courseLang=en-US) | Cisco | [Badge](https://www.credly.com/org/cisco/badge/endpoint-security) | Beginner | 27h |
+| [Network Defense](https://www.netacad.com/courses/network-defense?courseLang=en-US) | Cisco | [Badge](https://www.credly.com/org/cisco/badge/network-defense) | Beginner | 27h |
+| [Cyber Threat Management](https://www.netacad.com/courses/cyber-threat-management?courseLang=en-US) | Cisco | [Badge](https://www.credly.com/org/cisco/badge/cyber-threat-management) | Beginner | 16h |
+| [Cybersecurity and Cloud Fundamentals](https://training.fortinet.com/local/staticpage/view.php?page=library_cybersecurity-and-cloud-fundamentals) | Fortinet | [NSE 1 badge](https://training.fortinet.com/local/staticpage/view.php?page=nse_1) | Beginner | 11h |
+| [Introduction to Next Generation Firewall](https://training.fortinet.com/local/staticpage/view.php?page=library_introduction-to-next-generation-firewall) | Fortinet | [NSE 2 badge](https://training.fortinet.com/local/staticpage/view.php?page=nse_2) | Beginner | 2h |
+| [Introduction to Cybersecurity](https://cs50.harvard.edu/cybersecurity/) | Harvard CS50 | [Certificate](https://cs50.harvard.edu/cybersecurity/certificate/) | Beginner | 5 wk |
+| [Introduction to security, compliance, and identity concepts](https://learn.microsoft.com/en-us/training/paths/describe-concepts-of-security-compliance-identity/) | Microsoft Learn | Trophy | Beginner | 1h 37m |
+| [Introduction to Microsoft security solutions](https://learn.microsoft.com/en-us/training/paths/describe-capabilities-of-microsoft-security-solutions/) | Microsoft Learn | Trophy | Beginner | 3h 49m |
+| [Ethical Hacker](https://www.netacad.com/courses/ethical-hacker?courseLang=en-US) | Cisco | [Badge](https://www.credly.com/org/cisco/badge/ethical-hacker) | Intermediate | 70h |
+| [FortiGate Operator](https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-operator) | Fortinet | [NSE 3 badge](https://training.fortinet.com/local/staticpage/view.php?page=nse_3) | Intermediate | 8h |
+| [Data Privacy Fundamentals](https://cognitiveclass.ai/courses/data-privacy) | Cognitive Class | Certificate | Advanced | 3h |
+
+[Provider guide](#provider-legend) · [Cisco Networking Academy](https://www.netacad.com/catalogs/learn) · [Cognitive Class](https://cognitiveclass.ai/courses) · [Fortinet](https://training.fortinet.com/) · [CS50](https://cs50.harvard.edu/) · [Microsoft Learn](https://learn.microsoft.com/en-us/training/browse/) · [Back to top](#-the-free-credential-index)
 
 ---
 
