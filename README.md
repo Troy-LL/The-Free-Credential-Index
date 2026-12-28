@@ -54,6 +54,7 @@ You wouldn't read the whole library in alphabetical order. You don't have to sta
 2. **📋 Scan the table.** Match the difficulty and study time to your schedule. A dash means we couldn't verify a time estimate. CS50 weeks are self-paced units.
 3. **🔗 Open the title** to start the course. Links in **Free Award** take you to the provider's requirements, badge page, or quiz.
 4. **🏅 Claim your award.** A badge can cover a single skill. A trophy records a learning path. Certificates can require projects, and certifications require an exam.
+5. **📚 Put it to work.** Open a shelf’s **Field guide** for a project you can try with each credential. These are ideas for your portfolio, separate from the provider’s assignments.
 
 > [!TIP]
 > **New to tech?** Try [Harvard's CS50x](https://cs50.harvard.edu/x/) if you want to know how computers work. Only have a lunch break? [Introduction to Generative AI](https://www.skills.google/course_templates/536) takes about 45 minutes.
@@ -145,6 +146,11 @@ The icons follow each provider around the library. If a course moves, use **Quic
 
 ## 1. Artificial Intelligence & LLMs
 
+> [!TIP]
+> 🌟 **Most Valuable Pick** · **[Elements of AI](https://course.elementsofai.com/)**
+>
+> Wondering whether an AI feature belongs in your product at all? Start here. Then take **Ethics of AI** and write down who could be left out if the feature gets it wrong.
+
 | Provider | 🔗 Credential Name | Difficulty | Est. Time | Free Award |
 | :--- | :--- | :---: | :---: | :--- |
 | 🔘 Helsinki | [Elements of AI: Introduction to AI](https://course.elementsofai.com/) | 🟢 Beginner | 24–48h | [Certificate](https://www.elementsofai.com/faq/i-have-passed-an-elements-of-ai-course-where-is-my-certificate-2) |
@@ -162,11 +168,34 @@ The icons follow each provider around the library. If a course moves, use **Quic
 
 For the free Elements of AI certificate, choose **Introduction to AI**. Helsinki [charges for the Building AI certificate](https://www.elementsofai.com/faq/i-have-passed-an-elements-of-ai-course-where-is-my-certificate-2).
 
+<details>
+<summary>📚 <strong>Field guide</strong> · See where these 10 credentials can take you</summary>
+
+| Credential | Field | How to use it |
+| :--- | :--- | :--- |
+| Elements of AI: Introduction to AI | Library services | Sketch how a library could recommend books using patterns in anonymous borrowing records. |
+| Ethics of AI | Museum curation | Decide when a museum should label restored photographs that contain AI-generated details. |
+| Introduction to Generative AI | Event marketing | Draft three festival announcements from the same lineup and check each for invented details. |
+| Fundamentals of AI | Customer support | Identify which questions a hotel chatbot could answer and which need a receptionist. |
+| Intro to AI Ethics | Product research | Check whose opinions a review summarizer misses when it ignores short comments. |
+| Introduction to Modern AI | Community organizing | Turn a messy list of volunteer tasks into a weekend schedule with an AI assistant. |
+| AI concepts for developers and technology professionals | Oral history | Sketch a tool that transcribes interviews and highlights mentions of local landmarks. |
+| Introduction to Large Language Models | Copy editing | Compare likely endings for a sentence before and after adding context. |
+| ML Fairness | Accessibility | Compare captioning errors across accents using recordings of the same short passage. |
+| Introduction to Artificial Intelligence with Python | Puzzle design | Write a Python solver that finds the shortest way through a maze. |
+
+</details>
+
 [↑ Back to the library](#-the-free-credential-index)
 
 ---
 
 ## 2. Machine Learning & Deep Learning
+
+> [!TIP]
+> 🌟 **Most Valuable Pick** · **[Intro to Machine Learning](https://www.kaggle.com/learn/intro-to-machine-learning)**
+>
+> Try Kaggle's three-hour course if you know a little Python. Make your first prediction, then use **Datasets, Generalization, and Overfitting** to see whether it holds up on new data.
 
 | Provider | 🔗 Credential Name | Difficulty | Est. Time | Free Award |
 | :--- | :--- | :---: | :---: | :--- |
@@ -192,11 +221,41 @@ For the free Elements of AI certificate, choose **Introduction to AI**. Helsinki
 
 Each [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course) module below has its own quiz badge. Start with linear regression if you know Python and basic algebra.
 
+<details>
+<summary>📚 <strong>Field guide</strong> · See where these 17 credentials can take you</summary>
+
+| Credential | Field | How to use it |
+| :--- | :--- | :--- |
+| Machine Learning with Python | Bike sharing | Cluster bike stations by when riders pick up and return bikes. |
+| Deep Learning Fundamentals | Wildlife monitoring | Explain how a convolutional network could spot deer in trail camera photos. |
+| Machine Learning Basics | Botany | Train a classifier to identify iris species from petal and sepal measurements. |
+| Machine Learning with R | Sports analytics | Use R to predict race finish times from runners’ halfway splits. |
+| Intro to Machine Learning | Hospitality | Train a decision tree to estimate nightly room rates from hotel listings. |
+| Introduction to machine learning operations (MLOps) | Demand forecasting | Track changes to a sales model so teammates can reproduce last month’s forecast. |
+| Linear Regression | Print production | Estimate how much longer a print job takes for every hundred extra copies. |
+| Logistic Regression | Event planning | Estimate the probability that a workshop sells out based on first-week registrations. |
+| Classification | Email operations | Adjust a spam filter’s threshold and count how many genuine messages it blocks. |
+| Neural Networks | Postal services | Train a neural network to recognize handwritten digits on sample envelopes. |
+| Embeddings | Book discovery | Use embeddings to find novels with similar plots even when their blurbs share few words. |
+| Datasets, Generalization, and Overfitting | Agriculture | Test whether a crop yield model trained on one farm works on another. |
+| Intermediate Machine Learning | Used car sales | Compare ways to handle missing mileage when predicting used car prices. |
+| Machine Learning Explainability | Delivery logistics | Find which inputs most influence a model’s delivery time estimates. |
+| Intro to Game AI and Reinforcement Learning | Game design | Build a board game opponent and measure how often it beats random play. |
+| Create machine learning models | Energy analytics | Compare two models for predicting a building’s electricity use from weather records. |
+| Computer Vision Hands-on with PyTorch | Recycling | Train a PyTorch model to distinguish plastic bottles from aluminum cans in photos. |
+
+</details>
+
 [↑ Back to the library](#-the-free-credential-index)
 
 ---
 
 ## 3. Data Science & Big Data
+
+> [!TIP]
+> 🌟 **Most Valuable Pick** · **[Data Science Fundamentals](https://cognitiveclass.ai/learn/data-science)**
+>
+> Follow one question from start to finish. A bakery wants to know why it throws away bread on Fridays. What would you measure before you change how many loaves to bake?
 
 | Provider | 🔗 Credential Name | Difficulty | Est. Time | Free Award |
 | :--- | :--- | :---: | :---: | :--- |
@@ -222,11 +281,41 @@ Each [Google Machine Learning Crash Course](https://developers.google.com/machin
 
 The 30 hours for Data Science Fundamentals include Data Science 101, Data Science Methodology, and Data Science Tools. Each also has its own award.
 
+<details>
+<summary>📚 <strong>Field guide</strong> · See where these 17 credentials can take you</summary>
+
+| Credential | Field | How to use it |
+| :--- | :--- | :--- |
+| Data Science Fundamentals | Parks management | Investigate whether rainy weekends change how many people visit a local park. |
+| Data Science Tools | Open science | Create a notebook that lets other birders reproduce your monthly sighting counts. |
+| Big Data 101 | Streaming media | Estimate how much viewing data a streaming service collects during a live concert. |
+| Hadoop 101 | Digital archives | Use Hadoop to count place names across a collection of digitized newspapers. |
+| Text Analytics 101 | Arts journalism | Extract venue names and performance dates from local concert listings. |
+| Data Science 101 | Food service | List the data a bakery needs to investigate why bread goes unsold. |
+| Data Science Methodology | Visitor research | Design a study to test whether later museum hours attract more first-time visitors. |
+| Introduction to Data Science | Community recreation | Compare class attendance by time slot to find gaps in the weekly schedule. |
+| Introduction to Programming with R | Marine biology | Write an R function that summarizes tide pool species counts by survey site. |
+| Working with Numerical Data | Environmental monitoring | Flag unusual rainfall readings and put every station’s measurements in the same units. |
+| Working with Categorical Data | Apparel retail | Encode clothing sizes in order and give each fabric type its own indicator. |
+| Spark Fundamentals I | Transportation | Use Spark to find the busiest pickup hour in each taxi zone. |
+| Feature Engineering | Restaurant operations | Test whether days between booking and arrival help predict missed reservations. |
+| Time Series | Theater management | Forecast next weekend’s ticket sales using past sales and seasonal patterns. |
+| Geospatial Analysis | Urban planning | Map which neighborhoods lack a public playground within a kilometer. |
+| Data Science Essentials with Python | Sports reporting | Use Python to compare home and away scoring averages for each team. |
+| Get started with data engineering on Azure | Data engineering | Sketch a storage layout that separates inventory files by warehouse and date. |
+
+</details>
+
 [↑ Back to the library](#-the-free-credential-index)
 
 ---
 
 ## 4. Data Analytics & Visualization
+
+> [!TIP]
+> 🌟 **Most Valuable Picks** · **[CS50 SQL](https://cs50.harvard.edu/sql/) and [Power BI](https://learn.microsoft.com/en-us/training/paths/prepare-visualize-data-power-bi/)**
+>
+> Which products sell out before lunch? Join the sales and inventory tables in **SQL**, then use **Power BI** to show the shop owner when to restock.
 
 | Provider | 🔗 Credential Name | Difficulty | Est. Time | Free Award |
 | :--- | :--- | :---: | :---: | :--- |
@@ -247,6 +336,27 @@ The 30 hours for Data Science Fundamentals include Data Science 101, Data Scienc
 > **Quick Hub Access** · [🔴 Cisco Networking Academy](https://www.netacad.com/catalogs/learn) · [🟦 Cognitive Class](https://cognitiveclass.ai/courses) · [🟨 Skillshop](https://skillshop.withgoogle.com/) · [🟣 CS50](https://cs50.harvard.edu/) · [🎓 Kaggle](https://www.kaggle.com/learn) · [🟩 Microsoft Learn](https://learn.microsoft.com/en-us/training/browse/)
 
 For Google Analytics, sign in to Skillshop and pass the [certification assessment](https://support.google.com/analytics/answer/15068052?hl=en). The prep courses are optional.
+
+<details>
+<summary>📚 <strong>Field guide</strong> · See where these 13 credentials can take you</summary>
+
+| Credential | Field | How to use it |
+| :--- | :--- | :--- |
+| Data Visualization with Python | Public transit | Plot bus arrival delays by route and hour in a Python heatmap. |
+| SQL and Relational Databases 101 | Equipment rental | Join rental and inventory tables to find which tools never leave the shop. |
+| Data Analysis with Python | Automotive research | Use Python to explore how vehicle weight relates to fuel consumption. |
+| Pandas | Publishing | Merge book sales spreadsheets in pandas and total copies sold by imprint. |
+| Data Visualization | Travel planning | Chart the wettest months across several cities to help travelers pick dates. |
+| Intro to SQL | Music programming | Query a radio station’s playlists to find its most frequently repeated songs. |
+| Data Analytics Essentials | Nonprofit operations | Compare volunteer signups with actual turnout to spot shifts with frequent absences. |
+| Introduction to Databases with SQL | Costume design | Build a database that tracks which costumes each production borrowed and returned. |
+| Prepare and visualize data with Microsoft Power BI | Retail analytics | Build a Power BI report showing which products sell out fastest at each store. |
+| Google Analytics Certification | Digital marketing | Find which campaign brings the most visitors who complete a newsletter signup. |
+| Advanced SQL | Inventory management | Use a SQL window function to calculate running stock levels after each transaction. |
+| Data Cleaning | Local history | Standardize dates and street names before combining two decades of town records. |
+| Get started with Microsoft data analytics | Sales operations | Create a Power BI dashboard comparing monthly orders against targets for each region. |
+
+</details>
 
 [↑ Back to the library](#-the-free-credential-index)
 
@@ -467,7 +577,7 @@ Verified students can browse the [Student Developer Pack](https://education.gith
 Found a dead link? Got a free credential worth a spot on the shelf?
 
 - **Report a problem.** [Open an issue](https://github.com/Troy-LL/The-Free-Credential-Index/issues/new) with the course title, link, and the step where you got stuck. Leave out account details.
-- **Recommend a course.** Fork the repo and add a row to the right shelf. Update the shelf count and the total at the top.
+- **Recommend a course.** Fork the repo and add a row to the right shelf. Include a field and a project idea in the shelf's field guide. Update the shelf count and the total at the top.
 - **Send a pull request.** Include the provider's page showing how a new learner can earn the award for free.
 
 > [!IMPORTANT]
