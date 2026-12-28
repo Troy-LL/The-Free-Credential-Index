@@ -5,13 +5,16 @@
 Find tech courses that offer a free certificate, badge, or learning trophy.
 
 ![144 listings](https://img.shields.io/badge/Listings-144-blueviolet?style=for-the-badge&logo=academia&logoColor=white)
-![Last Updated](https://img.shields.io/badge/Last%20Updated-September%202026-brightgreen?style=for-the-badge&logo=googlecalendar&logoColor=white)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-December%202026-brightgreen?style=for-the-badge&logo=googlecalendar&logoColor=white)
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-ff69b4?style=for-the-badge&logo=github&logoColor=white)
+
 </div>
 
-**Start with the award you need.** A certificate records course or exam completion. A badge can cover a single skill or quiz. A Microsoft Learn trophy records a completed learning path. Employers and schools decide which awards they accept.
+**Short on time?** Earn a badge with [Introduction to Generative AI](https://www.skills.google/course_templates/536), a 45-minute course. For a longer programming course with a free certificate, start with [Harvard’s CS50x](https://cs50.harvard.edu/x/).
 
-[Report a broken link or fee](https://github.com/Troy-LL/The-Free-Credential-Index/issues/new) · [Suggest a course](#-contributing)
+The index lists courses whose providers offer both training and an award at no charge. A **badge** can cover a single quiz. A **trophy** records a completed learning path. **Certificates** can require graded projects, and **certifications** require an exam.
+
+[Provider guide](#provider-legend) · [Report a broken link or fee](https://github.com/Troy-LL/The-Free-Credential-Index/issues/new) · [Suggest a course](#-contributing)
 
 ## 🗺️ Table of Contents
 
@@ -34,61 +37,42 @@ Find tech courses that offer a free certificate, badge, or learning trophy.
 
 ## 📖 How to use this index
 
-Choose a subject above and open a course. Sign in with a free account to save your progress. Check the provider's completion rules before you start. Some courses require graded work, peer reviews, or a scheduled exam.
+Open a course title to start. Links in the **Free award** column show the requirements or take you to the quiz. If a link breaks, search for the title in the catalogs below the table.
+
+**Level** is a guide. **Time** estimates study time, excluding exam scheduling and grading. Weeks refer to CS50 units you can take at your own pace. A dash means we found no reliable estimate.
 
 > [!IMPORTANT]
-> If a page asks for payment, check which award you selected. A provider can sell a verified upgrade or a professional exam alongside a free course award. If you can't find the free option, [report it](https://github.com/Troy-LL/The-Free-Credential-Index/issues/new).
+> Check which award you selected before paying. Some providers sell an exam or verified upgrade alongside a free course award. If you can't find the free option, [report it](https://github.com/Troy-LL/The-Free-Credential-Index/issues/new).
 
 ## 🗺️ Suggested Learning Path for Beginners
 
+Each row is a separate track. Follow the arrows to choose your next course.
+
 ```mermaid
-flowchart TD
-    A(["🚀 Start Here\nPick a Goal"]) --> B["💻 Programming Basics\nCS50x · Python Essentials · freeCodeCamp"]
-    A --> C["📊 Data Track\nPandas · SQL · Data Analytics"]
-    A --> D["☁️ Cloud Track\nAWS Educate · Azure Fundamentals · GCP Foundations"]
-
-    B --> E["🤖 AI & ML\nElements of AI · Intro to ML · ML Crash Course"]
-    C --> E
-    D --> F["⚙️ DevOps\nDocker · Git · CI/CD · Linux Essentials"]
-
-    E --> G["🧠 Deep Learning\nNeural Nets · Keras · PyTorch"]
-    E --> H["🌐 Web Dev\nResponsive Design · JS Algorithms · React"]
-
-    G --> I["🔬 Specialisation\nComputer Vision · NLP · MLOps"]
-    H --> J["📱 Mobile Dev\nAndroid Compose · React Native · Flutter"]
-    F --> K["🔐 Cybersecurity\nCisco · Fortinet NSE · Pen Testing"]
-    F --> I
-
-    I --> L(["🏅 Credential Portfolio\nLinkedIn · GitHub · Credly"])
-    J --> L
-    K --> L
-
-    style A fill:#6d28d9,color:#fff,stroke:#4c1d95
-    style L fill:#059669,color:#fff,stroke:#065f46
-    style E fill:#2563eb,color:#fff,stroke:#1e40af
-    style G fill:#db2777,color:#fff,stroke:#9d174d
-    style I fill:#d97706,color:#fff,stroke:#92400e
+flowchart LR
+    A["Intro to Programming"] --> B["Python"] --> C["Intro to Machine Learning"]
+    D["Introduction to Data Science"] --> E["Pandas"] --> F["Data Visualization with Python"]
+    G["HTML Essentials"] --> H["CSS Essentials"] --> I["JavaScript Essentials 1"]
+    J["Describe cloud concepts"] --> K["Linux Unhatched"] --> L["Docker Essentials"]
 ```
-
----
 
 ## Provider Legend
 
-> [!NOTE]
-> **Quick Access Enabled:** For every category table, we have provided clickable tags to the featured providers' **Catalog Hubs** directly below. If a deep-link breaks, use those hubs to find your course.
-
-| Badge | Provider | Catalog Hub |
-| :---: | :--- | :--- |
-| 🟦 | **IBM** (Cognitive Class) | [cognitiveclass.ai/courses](https://cognitiveclass.ai/courses) |
-| 🟨 | **Google** (Google Skills) | [skills.google/catalog](https://www.skills.google/catalog) |
-| 🟩 | **Microsoft** (Learn) | [learn.microsoft.com/training](https://learn.microsoft.com/en-us/training/browse/) |
-| 🟧 | **AWS** (Skill Builder) | [skillbuilder.aws](https://skillbuilder.aws) |
-| 🔴 | **Cisco** (Networking Academy) | [netacad.com/catalogs/learn](https://www.netacad.com/catalogs/learn) |
-| 🟣 | **Harvard** (CS50) | [cs50.harvard.edu](https://cs50.harvard.edu/) |
-| 💠 | **freeCodeCamp** | [freecodecamp.org/learn](https://www.freecodecamp.org/learn/) |
-| 🎓 | **Kaggle** | [kaggle.com/learn](https://www.kaggle.com/learn) |
-| 🧡 | **Anthropic** | [anthropic.skilljar.com](https://anthropic.skilljar.com/) |
-| 🔘 | **Others** (Univs, Fortinet) | — |
+| Provider | How to claim the free award |
+| :--- | :--- |
+| [AWS Educate](https://aws.amazon.com/education/awseducate/) | Register with AWS Educate. The course links open its sign-in page. |
+| [Cisco Networking Academy](https://www.netacad.com/catalogs/learn) | Choose the free self-paced option. Check each badge link for the passing requirements. |
+| [Claude Academy](https://academy.claude.com/help/faq) | Pass every required quiz. Your free Claude account saves your badges. |
+| [Cognitive Class](https://cognitiveclass.ai/badge-program) | A course can offer a badge even if it lists no certificate. Follow the badge link to check the criteria. |
+| [Fortinet](https://helpdesk.training.fortinet.com/support/solutions/articles/73000524101-are-all-courses-available-online-) | Complete the self-paced course and its online exam. |
+| [freeCodeCamp](https://www.freecodecamp.org/news/christmas-presents-from-the-freecodecamp-community-to-help-you-crush-it-in-2027/) | Register for a scheduled exam and pass it. Foundational C# has [separate requirements](https://www.freecodecamp.org/news/free-microsoft-c-sharp-certification). |
+| [Google Developers](https://developers.google.com/profile/help/badges) | Sign in before the quiz. MLCC stands for [Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course). |
+| [Google Skills](https://www.skills.google/catalog) | Complete the listed [AI](https://cloud.google.com/blog/topics/training-certifications/new-generative-ai-trainings-from-google-cloud) or [cloud](https://cloud.google.com/blog/topics/training-certifications/no-cost-google-cloud-skills-boost-for-summer-2023) course for a completion badge. |
+| [Google Skillshop](https://support.google.com/skillshop/answer/14739859) | Sign in and pass the [Google Analytics certification assessment](https://support.google.com/skillshop/answer/14744470). |
+| [Harvard CS50](https://cs50.harvard.edu/x/certificate/) | Follow the course's grading rules and claim the free CS50 certificate. The verified edX upgrade costs extra. |
+| [Kaggle](https://www.kaggle.com/learn-course-certificates) | Complete the course exercises. Kaggle no longer maintains courses marked **Legacy**. Some exercises may fail because of outdated dependencies. |
+| [Microsoft Learn](https://learn.microsoft.com/en-us/training/support/faq) | Sign in for a module badge or a learning path trophy. Microsoft certification exams are separate. |
+| [University of Helsinki](https://fullstackopen.com/en/part0/general_info/) | Check the course rules. Full Stack Open offers a base certificate and separate certificates for the later topics. |
 
 ---
 
@@ -367,15 +351,15 @@ The [GitHub Student Developer Pack](https://education.github.com/pack) lists ben
 
 To add a course, submit a pull request with the official course link and a provider source for the free award. Check that a new learner can finish the required work and claim the award without a paid subscription, trial, or exam voucher. Update the category and overall counts.
 
-## ⭐ Star This Repo
+---
 
 <div align="center">
 
 **Built with ❤️ for lifelong learners everywhere.**
 
-*Last updated: September 2026*
+*Reviewed December 28, 2026 using public course pages and award requirements.*
 
-![Star History](https://img.shields.io/github/stars/Troy-LL/The-Free-Credential-Index?style=social)
+![GitHub stars](https://img.shields.io/github/stars/Troy-LL/The-Free-Credential-Index?style=social)
 
 </div>
 
