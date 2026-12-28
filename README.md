@@ -2,29 +2,20 @@
 
 # 🎓 The Free Credential Index
 
-### *Your Public Library of Knowledge Badges — Zero Cost, 100% Legitimate.*
+Find tech courses that offer a free certificate, badge, or learning trophy.
 
-> Think of this repo as a **librarian** who has already read every syllabus so you don't have to. Walk in, pick a shelf, and leave with a verifiable credential — free, forever.
-
-<br>
-
-![Total Certs](https://img.shields.io/badge/Total%20Certs-105%2B-blueviolet?style=for-the-badge&logo=academia&logoColor=white)
+![105 listings](https://img.shields.io/badge/Listings-105-blueviolet?style=for-the-badge&logo=academia&logoColor=white)
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-September%202026-brightgreen?style=for-the-badge&logo=googlecalendar&logoColor=white)
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-ff69b4?style=for-the-badge&logo=github&logoColor=white)
-![Awesome](https://img.shields.io/badge/Awesome-%E2%9C%94-orange?style=for-the-badge)
-
-<br>
-
-**No paywalls. No "audit-only" traps. No credit card required.**
-Every credential listed here issues a real, verifiable badge, certificate, or trophy — completely free.
-
 </div>
 
----
+**Start with the award you need.** A certificate records course or exam completion. A badge can cover a single skill or quiz. A Microsoft Learn trophy records a completed learning path. Employers and schools decide which awards they accept.
+
+[Report a broken link or fee](https://github.com/Troy-LL/The-Free-Credential-Index/issues/new) · [Suggest a course](#-contributing)
 
 ## 🗺️ Table of Contents
 
-| # | Category | Certs |
+| # | Category | Listings |
 |:--|:---------|:-----:|
 | 1 | [🤖 Artificial Intelligence & LLMs](#1-artificial-intelligence--llms) | 10 |
 | 2 | [🧠 Machine Learning & Deep Learning](#2-machine-learning--deep-learning) | 10 |
@@ -37,30 +28,16 @@ Every credential listed here issues a real, verifiable badge, certificate, or tr
 | 9 | [⚙️ DevOps & SRE](#9-devops--site-reliability-engineering-sre) | 10 |
 | 10 | [📱 Mobile App Development](#10-mobile-app-development) | 10 |
 | ✨ | [🌟 Bonus: Anthropic & Agentic AI](#bonus-anthropic-ai--agentic-workflows) | 5 |
-| 💡 | [Pro-Tips: Get Paid Certs for Free](#-pro-tip-how-to-get-paid-certifications-for-free-in-2026) | — |
+| 💡 | [Exam discounts and student offers](#exam-discounts-and-student-offers) | — |
 
 ---
 
-## 📖 How to Use This Repo (The Librarian's Guide)
+## 📖 How to use this index
 
-Think of every **category** as a **section of the library**. You don't need to read the whole library — you walk to the shelf that matches your goal.
-
-1. **🎯 Pick your shelf** — Use the Table of Contents above to jump to your area of interest.
-2. **📋 Scan the table** — Each row is a book (cert). Look at the `Difficulty` and `Est. Time` columns to find one that fits your schedule.
-3. **🔗 Click the link** — Every link drops you directly onto the enrollment page or the platform hub.
-4. **🏅 Earn your badge** — Complete the course, pass the assessment (if any), and claim your free, shareable credential.
-5. **🔄 Come back** — This repo is updated regularly. Star it so you never miss a new addition.
+Choose a subject above and open a course. Sign in with a free account to save your progress. Check the provider's completion rules before you start. Some courses require graded work, peer reviews, or a scheduled exam.
 
 > [!IMPORTANT]
-> **Disclaimer on Link Rot:** Tech platforms (especially IBM, Kaggle, and Cisco) frequently update their URL structures. If a link appears broken:
-> 1. Use the **[Quick Hub Access](#provider-legend)** tags provided below every table to visit that provider's main course catalog.
-> 2. Search for the **Certification Name** directly on their site.
-> 3. Please **[Open a PR](#-contributing)** to help us update the link for the community!
-
-> [!TIP]
-> **New to tech?** Start with [CS50: Intro to Computer Science](#5-programming--software-development) from Harvard — it is the single most impactful free credential you can earn and covers everything from C to Python to SQL.
-
----
+> If a page asks for payment, check which award you selected. A provider can sell a verified upgrade or a professional exam alongside a free course award. If you can't find the free option, [report it](https://github.com/Troy-LL/The-Free-Credential-Index/issues/new).
 
 ## 🗺️ Suggested Learning Path for Beginners
 
@@ -331,38 +308,15 @@ flowchart TD
 
 ---
 
-## 💡 Pro-Tip: How to Get "Paid" Certifications for Free in 2026
+## Exam discounts and student offers
 
-### 🟩 1. Microsoft Cloud Skills Challenges
-Microsoft runs **30-day learning sprints** tied to events like *Microsoft Ignite*. Complete the path → get a **100% off exam voucher**.
-
-📅 **Where to watch:** [Microsoft Learn Challenges](https://learn.microsoft.com/en-us/challenges/)
-
----
-
-### 🟧 2. AWS Community Builders & AWSome Days
-Attending **AWS Summits** or **AWSome Days** often yields **50–100% off exam vouchers**.
-
-📅 **Where to apply:** [AWS Community Builders](https://builder.aws.com/community/community-builders)
-
----
-
-### 🎓 3. The GitHub Student Developer Pack
-If you have a **`.edu` email**, this pack periodically drops **free certification vouchers** for platforms like DataCamp.
-
-📅 **Where to apply:** [education.github.com/pack](https://education.github.com/pack)
-
----
+The [GitHub Student Developer Pack](https://education.github.com/pack) lists benefits for verified students. Check the terms of each offer for eligibility and expiration dates. The index excludes offers that depend on a voucher, event, or student status.
 
 ## 🤝 Contributing
 
-PRs are welcome! Help us keep links updated or add new free certificates.
+[Open an issue](https://github.com/Troy-LL/The-Free-Credential-Index/issues/new) if a course moves, retires, or starts charging for its award. Include the course name, link, and the step where you ran into trouble. Leave out account details.
 
-1. Fork the repo.
-2. Add your entry (must be 100% free learning + 100% free badge).
-3. Submit a PR.
-
----
+To add a course, submit a pull request with the official course link and a provider source for the free award. Check that a new learner can finish the required work and claim the award without a paid subscription, trial, or exam voucher. Update the category and overall counts.
 
 ## ⭐ Star This Repo
 
