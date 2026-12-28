@@ -4,7 +4,7 @@
 
 Find tech courses that offer a free certificate, badge, or learning trophy.
 
-![135 listings](https://img.shields.io/badge/Listings-135-blueviolet?style=for-the-badge&logo=academia&logoColor=white)
+![138 listings](https://img.shields.io/badge/Listings-138-blueviolet?style=for-the-badge&logo=academia&logoColor=white)
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-September%202026-brightgreen?style=for-the-badge&logo=googlecalendar&logoColor=white)
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-ff69b4?style=for-the-badge&logo=github&logoColor=white)
 </div>
@@ -25,7 +25,7 @@ Find tech courses that offer a free certificate, badge, or learning trophy.
 | 6 | [🌐 Web Development](#6-web-development-front-end--back-end) | 14 |
 | 7 | [☁️ Cloud Computing](#7-cloud-computing-azure-aws-google-cloud) | 12 |
 | 8 | [🔐 Cybersecurity & Ethical Hacking](#8-cybersecurity--ethical-hacking) | 12 |
-| 9 | [⚙️ DevOps & SRE](#9-devops--site-reliability-engineering-sre) | 10 |
+| 9 | [⚙️ DevOps & SRE](#9-devops--site-reliability-engineering-sre) | 13 |
 | 10 | [📱 Mobile App Development](#10-mobile-app-development) | 10 |
 | ✨ | [🌟 Bonus: Anthropic & Agentic AI](#bonus-anthropic-ai--agentic-workflows) | 5 |
 | 💡 | [Exam discounts and student offers](#exam-discounts-and-student-offers) | — |
@@ -292,20 +292,25 @@ For [Fortinet NSE 1, 2, and 3](https://helpdesk.training.fortinet.com/support/so
 
 ## 9. DevOps & Site Reliability Engineering (SRE)
 
-| Provider | Certification Name | Difficulty | Est. Time | 🔗 Link |
-| :--- | :--- | :---: | :---: | :--- |
-| 🟦 IBM | Docker Essentials | 🟢 Beginner | 5h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/docker-essentials) |
-| 🟦 IBM | Kubernetes Operators Intermediate | 🟡 Intermediate | 7h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/kubernetes-operators-intermediate) |
-| 🔴 Cisco | NDG Linux Unhatched | 🟢 Beginner | 8h | [netacad.com](https://www.netacad.com/courses/linux-unhatched) |
-| 🔴 Cisco | NDG Linux Essentials | 🟡 Intermediate | 70h | [netacad.com](https://www.netacad.com/courses/linux-essentials) |
-| 🟩 MS | Automate Workflows with GitHub Actions | 🟢 Beginner | 6h | [learn.microsoft.com](https://learn.microsoft.com/en-us/training/paths/github-actions/) |
-| 🟦 IBM | Introduction to DevOps | 🟢 Beginner | 9h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/introduction-to-devops) |
-| 🟦 IBM | Getting Started with Git and GitHub | 🟢 Beginner | 7h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/getting-started-with-git-and-github) |
-| 🟩 MS | Implement CI with Azure Pipelines & GitHub Actions | 🟡 Intermediate | 5h | [learn.microsoft.com](https://learn.microsoft.com/en-us/training/paths/az-400-implement-ci-azure-pipelines-github-actions/) |
-| 🟦 IBM | Continuous Integration and Continuous Delivery | 🟡 Intermediate | 14h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/continuous-integration-and-continuous-delivery-ci-cd) |
-| 🟦 IBM | Linux Commands and Shell Scripting | 🟢 Beginner | 14h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/hands-on-introduction-to-linux-commands-and-shell-scripting) |
+For the Linux badges, enroll through Cisco Networking Academy. [NDG’s standalone courses](https://www.netdevgroup.com/online/support/certificates-and-completion) offer the material without the badge. The IBM DevOps certificate covers the full 14-course path. The Kubernetes Operators labs require admin access to a cluster.
 
-> **Quick Hub Access:** [🟦 IBM](https://cognitiveclass.ai/courses) · [🟩 Microsoft](https://learn.microsoft.com/en-us/training/browse/) · [🔴 Cisco](https://www.netacad.com/catalogs/learn)
+| Course or path | Provider | Free award | Level | Time |
+| :--- | :--- | :--- | :--- | ---: |
+| [Docker Essentials: A Developer Introduction](https://cognitiveclass.ai/courses/docker-essentials) | Cognitive Class | Certificate | Beginner | 3h |
+| [IBM DevOps and Software Engineering Professional Certificate](https://cognitiveclass.ai/learn/ibm-devops-and-software-engineering-professional-certificate) | Cognitive Class | Certificate | Beginner | 195h |
+| [Linux Unhatched](https://www.netacad.com/courses/linux-unhatched?courseLang=en-US) | Cisco / NDG | [Badge](https://www.credly.com/org/cisco/badge/linux-unhatched) | Beginner | 8h |
+| [Getting Started with Cloud Operations](https://awseducate.instructure.com/courses/889) | AWS Educate | [Badge](https://www.credly.com/org/amazon-web-services/badge/aws-educate-getting-started-with-cloud-ops-training) | Beginner | — |
+| [Automate development tasks by using GitHub Actions](https://learn.microsoft.com/en-us/training/modules/github-actions-automate-tasks/) | Microsoft Learn | Badge | Beginner | 49m |
+| [Build continuous integration workflows by using GitHub Actions](https://learn.microsoft.com/en-us/training/modules/github-actions-ci/) | Microsoft Learn | Badge | Beginner | 1h 21m |
+| [Full Stack Open: CI/CD](https://courses.mooc.fi/org/uh-cs/courses/full-stack-open-continuous-integration) | Helsinki | Certificate | Intermediate | — |
+| [Full Stack Open: Containers](https://courses.mooc.fi/org/uh-cs/courses/full-stack-open-containers) | Helsinki | Certificate | Intermediate | — |
+| [Production ML Systems](https://developers.google.com/machine-learning/crash-course/production-ml-systems) | Google MLCC | [Badge](https://developers.google.com/machine-learning/crash-course/production-ml-systems/test-your-knowledge) | Intermediate | 1h 10m |
+| [Kubernetes Operators Intermediate](https://cognitiveclass.ai/courses/kubernetes-operators-intermediate) | Cognitive Class | [Badge](https://cognitiveclass.ai/badges/intermediate-kubernetes-operator) | Intermediate | 7h |
+| [Linux Essentials](https://www.netacad.com/courses/linux-essentials?courseLang=en-US) | Cisco / NDG | [Badge](https://www.credly.com/org/cisco/badge/linux-essentials) | Intermediate | 70h |
+| [Create and publish custom GitHub actions](https://learn.microsoft.com/en-us/training/modules/create-custom-github-actions/) | Microsoft Learn | Badge | Intermediate | 26m |
+| [AZ-400: Implement CI with Azure Pipelines and GitHub Actions](https://learn.microsoft.com/en-us/training/paths/az-400-implement-ci-azure-pipelines-github-actions/) | Microsoft Learn | Trophy | Advanced | 6h 36m |
+
+[Provider guide](#provider-legend) · [AWS Educate](https://aws.amazon.com/education/awseducate/) · [Cisco Networking Academy](https://www.netacad.com/catalogs/learn) · [Cognitive Class](https://cognitiveclass.ai/courses) · [Google ML Crash Course](https://developers.google.com/machine-learning/crash-course) · [Microsoft Learn](https://learn.microsoft.com/en-us/training/browse/) · [Helsinki](https://www.mooc.fi/en/) · [Back to top](#-the-free-credential-index)
 
 ---
 
