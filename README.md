@@ -364,6 +364,11 @@ For Google Analytics, sign in to Skillshop and pass the [certification assessmen
 
 ## 5. Programming & Software Development
 
+> [!TIP]
+> 🌟 **Most Valuable Pick** · **[Harvard's CS50x](https://cs50.harvard.edu/x/)**
+>
+> Want to understand what happens between clicking a button and seeing a result? Start with **Introduction to Computer Science**. If you want to automate a weekly report, go straight to **Introduction to Programming with Python**.
+
 | Provider | 🔗 Credential Name | Difficulty | Est. Time | Free Award |
 | :--- | :--- | :---: | :---: | :--- |
 | 🟦 Cognitive Class | [Python for Data Science](https://cognitiveclass.ai/courses/python-for-data-science) | 🟢 Beginner | 18h | [Badge](https://cognitiveclass.ai/badges/python-data-science) |
@@ -389,11 +394,42 @@ For Google Analytics, sign in to Skillshop and pass the [certification assessmen
 
 For C#, [complete six Microsoft Learn paths and pass the freeCodeCamp exam](https://www.freecodecamp.org/news/free-microsoft-c-sharp-certification).
 
+<details>
+<summary>📚 <strong>Field guide</strong> · See where these 18 credentials can take you</summary>
+
+| Credential | Field | How to use it |
+| :--- | :--- | :--- |
+| Python for Data Science | Library services | Use Python to find which genres had the most checkouts last summer. |
+| Reactive Architecture: Introduction to Reactive Systems | Ticketing systems | Sketch how a ticketing site could queue requests when a concert goes on sale. |
+| Introduction to Open Source | Open source maintenance | Write a sample issue that helps a volunteer reproduce a documentation error. |
+| Python | Food service | Write a Python function that scales a recipe to the number of guests. |
+| Intro to Programming | Book retail | Calculate how many full display tables you can stock with a shipment of books. |
+| Python Essentials 1 | Theater production | Write a loop that prints a numbered prop checklist for each scene. |
+| C++ Essentials 1 | Recreation management | Build a console program that tallies laps and reports each swimmer’s total. |
+| Introduction to Programming with Scratch | Museum education | Animate a Scratch exhibit where visitors click a fossil to reveal its story. |
+| Introduction to Programming with Python | Audio production | Write and test a Python script that sorts recording filenames by session date. |
+| Introduction to Computer Science | Community recreation | Build a searchable catalog so a game club can find games by player count. |
+| Python Programming Fundamentals | Event operations | Group a list of workshop signups by session and count the occupied seats. |
+| Foundational C# with Microsoft | Equipment rental | Build a console tool that flags overdue rentals from a set of sample records. |
+| Introduction to Git | Document editing | Compare two versions of a handbook and restore one deleted paragraph with Git. |
+| Computer Science for Business | Product management | Compare the costs of building a reservation system and licensing an existing one. |
+| Computer Science for Lawyers | Legal technology | Use SQL to find duplicate documents in a fictional case archive. |
+| Full Stack Open: TypeScript | Publishing software | Define TypeScript types that catch missing bylines before an article reaches the editor. |
+| Python Essentials 2 | Photography | Write a script that reads a shot list and flags rows with missing filenames. |
+| Data Structures and Algorithms with Python | Transit planning | Represent bus stops as a graph and find the route with the fewest stops. |
+
+</details>
+
 [↑ Back to the library](#-the-free-credential-index)
 
 ---
 
 ## 6. Web Development (Front-end & Back-end)
+
+> [!TIP]
+> 🌟 **Most Valuable Pick** · **[Full Stack Open](https://fullstackopen.com/en/)**
+>
+> Comfortable with JavaScript? Build a small service with React and a backend. Starting from scratch? Take **HTML Essentials → CSS Essentials → JavaScript Essentials 1** first.
 
 | Provider | 🔗 Credential Name | Difficulty | Est. Time | Free Award |
 | :--- | :--- | :---: | :---: | :--- |
@@ -416,6 +452,29 @@ For C#, [complete six Microsoft Learn paths and pass the freeCodeCamp exam](http
 > **Quick Hub Access** · [🔴 Cisco Networking Academy](https://www.netacad.com/catalogs/learn) · [💠 freeCodeCamp](https://www.freecodecamp.org/learn) · [🟣 CS50](https://cs50.harvard.edu/) · [🟩 Microsoft Learn](https://learn.microsoft.com/en-us/training/browse/) · [🔘 Helsinki](https://www.mooc.fi/en/)
 
 Choose a [current freeCodeCamp exam](https://www.freecodecamp.org/news/christmas-presents-from-the-freecodecamp-community-to-help-you-crush-it-in-2027/) when you are ready. You can register for one exam every 30 days. For [Full Stack Open](https://fullstackopen.com/en/part0/general_info/), submit exercises to earn the certificate without taking the university exam.
+
+<details>
+<summary>📚 <strong>Field guide</strong> · See where these 15 credentials can take you</summary>
+
+| Credential | Field | How to use it |
+| :--- | :--- | :--- |
+| HTML Essentials | Community publishing | Mark up a neighborhood newsletter with headings, article links and descriptive image captions. |
+| CSS Essentials | Restaurant marketing | Style a menu so dish names and prices stay aligned on narrow screens. |
+| JavaScript Essentials 1 | Sports administration | Write a JavaScript function that awards league points for wins, losses and draws. |
+| Web Design with HTML, CSS, and JavaScript | Festival production | Build a festival schedule that lets visitors filter performances by stage. |
+| Build web apps with Blazor | Volunteer coordination | Build a Blazor signup page that updates available shifts as volunteers select them. |
+| Build web apps with ASP.NET Core for beginners | Facilities management | Create a web form for logging room repairs and displaying outstanding requests. |
+| Learn the basics of web accessibility | Public services | Check a library website for unclear link text and missing image descriptions. |
+| Full Stack Open | Community gardening | Build a garden plot directory where members can update what they planted. |
+| Full Stack Open: GraphQL | Arts publishing | Write a GraphQL query that returns an exhibition title and its participating artists. |
+| Full Stack Open: Relational databases | Film programming | Model films, venues and screenings so one film can play at several locations. |
+| JavaScript Essentials 2 | Media production | Use JavaScript promises to load several caption files and report any missing ones. |
+| Web Programming with Python and JavaScript | Community education | Build a class registration site where learners can join or leave a waiting list. |
+| Front-End Development Libraries | Radio production | Create a React playlist editor where a producer can rearrange songs before airtime. |
+| Relational Databases | Collection management | Query a sample collection database to find objects scheduled for two exhibitions at once. |
+| Back-End Development and APIs | Community information | Create an API that returns a neighborhood market’s hours and address by name. |
+
+</details>
 
 [↑ Back to the library](#-the-free-credential-index)
 
@@ -500,6 +559,11 @@ For the Linux badges, enroll through Cisco Networking Academy. [NDG’s standalo
 
 ## 10. Mobile App Development
 
+> [!TIP]
+> 🌟 **Most Valuable Pick** · **[Build a basic layout](https://developer.android.com/courses/pathways/android-basics-compose-unit-1-pathway-3)**
+>
+> Make a concert poster you can open on your phone. Follow it with **Interacting with UI and state** so fans can tap a button to save the show.
+
 | Provider | 🔗 Credential Name | Difficulty | Est. Time | Free Award |
 | :--- | :--- | :---: | :---: | :--- |
 | 🟨 Google | [Introduction to programming in Kotlin](https://developer.android.com/courses/pathways/android-basics-compose-unit-1-pathway-1) | 🟢 Beginner | 3h | [Badge](https://developers.google.com/profile/help/badges) |
@@ -519,6 +583,27 @@ For the Linux badges, enroll through Cisco Networking Academy. [NDG’s standalo
 > **Quick Hub Access** · [🟨 Android](https://developer.android.com/courses) · [🟨 Google pathways](https://developers.google.com/learn/pathways) · [🟩 Microsoft Learn](https://learn.microsoft.com/en-us/training/browse/) · [🔘 Helsinki](https://www.mooc.fi/en/)
 
 For [Google developer badges](https://developers.google.com/profile/help/badges), sign in and pass the quiz at the end of the linked pathway.
+
+<details>
+<summary>📚 <strong>Field guide</strong> · See where these 13 credentials can take you</summary>
+
+| Credential | Field | How to use it |
+| :--- | :--- | :--- |
+| Introduction to programming in Kotlin | Event planning | Write a Kotlin function that prints a place card from a guest’s name. |
+| Build a basic layout | Arts marketing | Lay out a concert announcement with a poster image, venue name and showtime. |
+| Interacting with UI and state | Visitor services | Build a tap counter that updates the displayed attendance as visitors enter a gallery. |
+| Build apps with Flutter | Tourism | Build a Flutter walking guide with a short description and photo for each stop. |
+| Build mobile and desktop apps with .NET MAUI | Equipment services | Build a gear checklist that runs on the workshop computer and a technician’s phone. |
+| Full Stack Open: React Native | Cultural journalism | Create a React Native app where reviewers can browse venues and rate recent shows. |
+| Compose essentials | Audio publishing | Build a reusable Compose episode card with a title, duration and expandable description. |
+| Architecture and state | Volunteer coordination | Keep a volunteer’s selected shift visible when they rotate the signup screen. |
+| Material Design for Flutter | Travel publishing | Style a Flutter city guide with Material cards, consistent type and a destination filter. |
+| Build engaging cross-platform experiences with Firebase and Flutter | Community events | Build a shared event guestbook that shows new messages as attendees post them. |
+| Navigation in Jetpack Compose | Transit apps | Let commuters tap a route, view its stops, and return to their search. |
+| Adapt for different screen sizes | Digital publishing | Show a reading list and article side by side on a tablet. |
+| Use Room for data persistence | Field research | Store wildlife sightings on a phone so researchers can log observations offline. |
+
+</details>
 
 [↑ Back to the library](#-the-free-credential-index)
 
