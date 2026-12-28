@@ -44,17 +44,63 @@ Open a course title to start. Links in the **Free award** column show the requir
 > [!IMPORTANT]
 > Check which award you selected before paying. Some providers sell an exam or verified upgrade alongside a free course award. If you can't find the free option, [report it](https://github.com/Troy-LL/The-Free-Credential-Index/issues/new).
 
+<a name="learning-map"></a>
+
 ## 🗺️ Suggested Learning Path for Beginners
 
-Each row is a separate track. Follow the arrows to choose your next course.
+Pick a goal at the top. The numbers match the shelves below. Follow a solid arrow for a suggested next step or a dotted one to switch fields. You can stop at any shelf and build something.
 
 ```mermaid
-flowchart LR
-    A["Intro to Programming"] --> B["Python"] --> C["Intro to Machine Learning"]
-    D["Introduction to Data Science"] --> E["Pandas"] --> F["Data Visualization with Python"]
-    G["HTML Essentials"] --> H["CSS Essentials"] --> I["JavaScript Essentials 1"]
-    J["Describe cloud concepts"] --> K["Linux Unhatched"] --> L["Docker Essentials"]
+flowchart TD
+    Start(["🚀 Start here<br/>Pick a goal"])
+    Start --> Code["💻 5 · Learn to code<br/>CS50x or Python"]
+    Start --> Data["📊 3 · Explore data<br/>Intro to Data Science"]
+    Start --> AI["🤖 1 · Understand AI<br/>Elements of AI"]
+    Start --> Cloud["☁️ 7 · Run systems<br/>Cloud concepts"]
+
+    Code --> Web["🌐 6 · Web apps<br/>JavaScript → React"]
+    Web --> Mobile["📱 10 · Mobile apps<br/>React Native"]
+    Data --> Analytics["📈 4 · Analytics<br/>Pandas → SQL"]
+    Analytics --> ML["🧠 2 · Machine learning<br/>Intro to ML"]
+    Cloud --> Ops["⚙️ 9 · DevOps<br/>Linux → Docker"]
+    Ops --> Security["🔐 8 · Security<br/>Network Defense"]
+    AI --> Fluency["🧡 Bonus · AI fluency<br/>Claude 101"]
+    Fluency --> Agents["🧡 Bonus · AI tools<br/>Build an MCP server"]
+    Code -.-> Analytics
+    Analytics -.-> Agents
+
+    Mobile --> App["A booking app"]
+    ML --> Report["A demand forecast"]
+    Security --> System["A network diagram"]
+    Agents --> Review["A catalog lookup tool"]
+
+    App & Report & System & Review --> Portfolio(["🏅 Your portfolio<br/>Project + credential"])
+
+    classDef start fill:#6d28d9,stroke:#4c1d95,color:#fff
+    classDef build fill:#1d4ed8,stroke:#1e40af,color:#fff
+    classDef data fill:#9d174d,stroke:#831843,color:#fff
+    classDef cloud fill:#0e7490,stroke:#155e75,color:#fff
+    classDef ai fill:#b45309,stroke:#92400e,color:#fff
+    classDef done fill:#047857,stroke:#065f46,color:#fff
+    class Start start
+    class Code,Web,Mobile build
+    class Data,Analytics,ML data
+    class Cloud,Ops,Security cloud
+    class AI,Fluency,Agents ai
+    class Portfolio done
 ```
+
+| If you want to… | Visit these shelves in order | What goes in your portfolio? |
+| :--- | :--- | :--- |
+| Build a booking app | [💻 Programming](#5-programming--software-development) → [🌐 Web](#6-web-development-front-end--back-end) → [📱 Mobile](#10-mobile-app-development) | A room calendar that prevents double bookings. Learn React before React Native, or go straight to Kotlin for Android. |
+| Forecast demand | [📊 Data science](#3-data-science--big-data) → [📈 Analytics](#4-data-analytics--visualization) → [🧠 ML](#2-machine-learning--deep-learning) | A bakery's weekend sales forecast. Compare your model with a guess based on last Saturday. Pick up [Python](#5-programming--software-development) before Pandas. |
+| Build a research assistant | [🤖 AI basics](#1-artificial-intelligence--llms) → [🧡 Claude Academy](#bonus-anthropic-ai--agentic-workflows) | A book lookup tool and five questions it should answer correctly. If you're new to Python and APIs, start with a checklist for spotting invented details in summaries. |
+| Support a small business | [☁️ Cloud](#7-cloud-computing-azure-aws-google-cloud) → [⚙️ DevOps](#9-devops--site-reliability-engineering-sre) → [🔐 Security](#8-cybersecurity--ethical-hacking) | A network diagram showing how a café keeps guest Wi-Fi separate from staff devices. |
+
+> [!TIP]
+> **One project can visit more than one shelf.** Start with the bakery's sales spreadsheet. Add a Python script to clean it, a dashboard for the owner, and a forecast for the baker. Let one question guide the whole project. *How much bread should we make on Saturday?*
+
+---
 
 ## Provider Legend
 
