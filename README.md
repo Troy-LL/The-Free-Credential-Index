@@ -4,7 +4,7 @@
 
 Find tech courses that offer a free certificate, badge, or learning trophy.
 
-![105 listings](https://img.shields.io/badge/Listings-105-blueviolet?style=for-the-badge&logo=academia&logoColor=white)
+![112 listings](https://img.shields.io/badge/Listings-112-blueviolet?style=for-the-badge&logo=academia&logoColor=white)
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-September%202026-brightgreen?style=for-the-badge&logo=googlecalendar&logoColor=white)
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-ff69b4?style=for-the-badge&logo=github&logoColor=white)
 </div>
@@ -19,7 +19,7 @@ Find tech courses that offer a free certificate, badge, or learning trophy.
 |:--|:---------|:-----:|
 | 1 | [🤖 Artificial Intelligence & LLMs](#1-artificial-intelligence--llms) | 10 |
 | 2 | [🧠 Machine Learning & Deep Learning](#2-machine-learning--deep-learning) | 10 |
-| 3 | [📊 Data Science & Big Data](#3-data-science--big-data) | 10 |
+| 3 | [📊 Data Science & Big Data](#3-data-science--big-data) | 17 |
 | 4 | [📈 Data Analytics & Visualization](#4-data-analytics--visualization) | 10 |
 | 5 | [💻 Programming & Software Development](#5-programming--software-development) | 10 |
 | 6 | [🌐 Web Development](#6-web-development-front-end--back-end) | 10 |
@@ -94,23 +94,22 @@ flowchart TD
 
 ## 1. Artificial Intelligence & LLMs
 
-> [!TIP]
-> **Most Valuable Picks:** 🌟 **Elements of AI** (Helsinki) is the gold standard for building a real conceptual foundation. Pair it with 🌟 **Introduction to Generative AI** (Google) for immediate practical value in 2026's job market.
+For the free Elements of AI certificate, choose **Introduction to AI**. Helsinki [charges for the Building AI certificate](https://www.elementsofai.com/faq/i-have-passed-an-elements-of-ai-course-where-is-my-certificate-2).
 
-| Provider | Certification Name | Difficulty | Est. Time | 🔗 Link |
-| :--- | :--- | :---: | :---: | :--- |
-| 🔘 Helsinki | Elements of AI | 🟢 Beginner | 30h | [elementsofai.com](https://www.elementsofai.com/) |
-| 🟦 IBM | Fundamentals of AI | 🟢 Beginner | 3h | [cognitiveclass.ai](https://cognitiveclass.ai/learn/fundamentals-of-ai) |
-| 🎓 Kaggle | Intro to AI Ethics | 🟢 Beginner | 4h | [kaggle.com/learn/intro-to-ai-ethics](https://www.kaggle.com/learn/intro-to-ai-ethics) |
-| 🔴 Cisco | Introduction to Modern AI | 🟢 Beginner | 4h | [netacad.com](https://www.netacad.com/courses/introduction-to-modern-ai) |
-| 🔘 Helsinki | Building AI | 🟡 Intermediate | 50h | [buildingai.elementsofai.com](https://buildingai.elementsofai.com/) |
-| 🟦 IBM | Data Science Tools (Watson Studio) | 🟡 Intermediate | 15h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/data-science-hands-open-source-tools-2) |
-| 🔘 Helsinki | Ethics of AI | 🟢 Beginner | 15h | [ethics-of-ai.mooc.fi](https://ethics-of-ai.mooc.fi/) |
-| 🟨 Google | Introduction to Generative AI | 🟢 Beginner | 8h | [skills.google/paths/118](https://www.skills.google/paths/118) |
-| 🔘 DL.AI | Prompt Engineering for Developers | 🟡 Intermediate | 2h | [deeplearning.ai](https://www.deeplearning.ai/courses/chatgpt-prompt-engineering-for-developers/) |
-| 🟩 MS | Develop AI Agents on Azure | 🟡 Intermediate | 4h | [learn.microsoft.com](https://learn.microsoft.com/en-us/training/paths/develop-ai-agents-azure/) |
+| Course or path | Provider | Free award | Level | Time |
+| :--- | :--- | :--- | :--- | ---: |
+| [Elements of AI: Introduction to AI](https://course.elementsofai.com/) | Helsinki | [Certificate](https://www.elementsofai.com/faq/i-have-passed-an-elements-of-ai-course-where-is-my-certificate-2) | Beginner | 24–48h |
+| [Ethics of AI](https://ethics-of-ai.mooc.fi/) | Helsinki | [Certificate](https://ethics-of-ai.mooc.fi/faq/) | Beginner | — |
+| [Introduction to Generative AI](https://www.skills.google/course_templates/536) | Google Skills | Badge | Beginner | 45m |
+| [Fundamentals of AI](https://cognitiveclass.ai/learn/fundamentals-of-ai) | Cognitive Class | Certificate | Beginner | 3h |
+| [Intro to AI Ethics](https://www.kaggle.com/learn/intro-to-ai-ethics) | Kaggle (Legacy) | Certificate | Beginner | 4h |
+| [Introduction to Modern AI](https://www.netacad.com/courses/introduction-to-modern-ai?courseLang=en-US) | Cisco | [Badge](https://www.credly.com/org/cisco/badge/introduction-to-modern-ai) | Beginner | 6h |
+| [AI concepts for developers and technology professionals](https://learn.microsoft.com/en-us/training/paths/ai-concepts/) | Microsoft Learn | Trophy | Beginner | 3h 51m |
+| [Introduction to Large Language Models](https://developers.google.com/machine-learning/crash-course/llm) | Google MLCC | [Badge](https://developers.google.com/machine-learning/crash-course/llm/test-your-knowledge) | Intermediate | 45m |
+| [ML Fairness](https://developers.google.com/machine-learning/crash-course/fairness) | Google MLCC | [Badge](https://developers.google.com/machine-learning/crash-course/fairness/test-your-knowledge) | Intermediate | 1h 50m |
+| [Introduction to Artificial Intelligence with Python](https://cs50.harvard.edu/ai/) | Harvard CS50 | [Certificate](https://cs50.harvard.edu/ai/certificate/) | Intermediate | 7 wk |
 
-> **Quick Hub Access:** [🟦 IBM](https://cognitiveclass.ai/courses) · [🟨 Google](https://www.skills.google/catalog) · [🟩 Microsoft](https://learn.microsoft.com/en-us/training/browse/) · [🔴 Cisco](https://www.netacad.com/catalogs/learn) · [🎓 Kaggle](https://www.kaggle.com/learn)
+[Provider guide](#provider-legend) · [Cisco Networking Academy](https://www.netacad.com/catalogs/learn) · [Cognitive Class](https://cognitiveclass.ai/courses) · [Google ML Crash Course](https://developers.google.com/machine-learning/crash-course) · [Google Skills](https://www.skills.google/catalog) · [CS50](https://cs50.harvard.edu/) · [Kaggle](https://www.kaggle.com/learn) · [Microsoft Learn](https://learn.microsoft.com/en-us/training/browse/) · [Helsinki](https://www.mooc.fi/en/) · [Back to top](#-the-free-credential-index)
 
 ---
 
@@ -138,23 +137,29 @@ flowchart TD
 
 ## 3. Data Science & Big Data
 
-> [!TIP]
-> **Most Valuable Pick:** 🌟 **CS50's Intro to AI with Python** (Harvard) combines academic rigor with practical Python skills.
+The 30 hours for Data Science Fundamentals include Data Science 101, Data Science Methodology, and Data Science Tools. Each also has its own award.
 
-| Provider | Certification Name | Difficulty | Est. Time | 🔗 Link |
-| :--- | :--- | :---: | :---: | :--- |
-| 🟦 IBM | Data Science Fundamentals | 🟢 Beginner | 15h | [cognitiveclass.ai](https://cognitiveclass.ai/learn/data-science) |
-| 🔴 Cisco | Intro to Data Science | 🟢 Beginner | 6h | [netacad.com](https://www.netacad.com/courses/introduction-data-science) |
-| 🎓 Kaggle | Feature Engineering | 🟡 Intermediate | 5h | [kaggle.com/learn/feature-engineering](https://www.kaggle.com/learn/feature-engineering) |
-| 🎓 Kaggle | Time Series | 🟡 Intermediate | 5h | [kaggle.com/learn/time-series](https://www.kaggle.com/learn/time-series) |
-| 🎓 Kaggle | Geospatial Analysis | 🟡 Intermediate | 4h | [kaggle.com/learn/geospatial-analysis](https://www.kaggle.com/learn/geospatial-analysis) |
-| 🟦 IBM | Big Data 101 | 🟢 Beginner | 3h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/what-is-big-data) |
-| 🟦 IBM | Hadoop 101 | 🟢 Beginner | 20h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/introduction-to-hadoop) |
-| 🟦 IBM | Spark Fundamentals I | 🟡 Intermediate | 4h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/what-is-spark) |
-| 🟣 Harvard | CS50's Intro to AI with Python | 🟢 Beginner | 30h | [cs50.harvard.edu/ai](https://cs50.harvard.edu/ai/) |
-| 🟦 IBM | Text Analytics 101 | 🟡 Intermediate | 5h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/text-analytics-101) |
+| Course or path | Provider | Free award | Level | Time |
+| :--- | :--- | :--- | :--- | ---: |
+| [Data Science Fundamentals](https://cognitiveclass.ai/learn/data-science) | Cognitive Class | [Badge](https://cognitiveclass.ai/badges/data-science-foundations-graduate) | Beginner | 30h |
+| [Data Science Tools](https://cognitiveclass.ai/courses/data-science-hands-open-source-tools-2) | Cognitive Class | [Badge](https://cognitiveclass.ai/badges/data-science-tools) | Beginner | 15h |
+| [Big Data 101](https://cognitiveclass.ai/courses/what-is-big-data) | Cognitive Class | [Badge](https://cognitiveclass.ai/badges/big-data-foundations) | Beginner | 3h |
+| [Hadoop 101](https://cognitiveclass.ai/courses/introduction-to-hadoop) | Cognitive Class | Certificate | Beginner | 20h |
+| [Text Analytics 101](https://cognitiveclass.ai/courses/text-analytics-101) | Cognitive Class | Certificate | Beginner | 3h |
+| [Data Science 101](https://cognitiveclass.ai/courses/data-science-101) | Cognitive Class | Certificate | Beginner | 11h |
+| [Data Science Methodology](https://cognitiveclass.ai/courses/data-science-methodology-2) | Cognitive Class | [Badge](https://cognitiveclass.ai/badges/data-science-methodologies) | Beginner | 4h |
+| [Introduction to Data Science](https://www.netacad.com/courses/introduction-data-science?courseLang=en-US) | Cisco | [Badge](https://www.credly.com/org/cisco/badge/introduction-to-data-science) | Beginner | 6h |
+| [Introduction to Programming with R](https://cs50.harvard.edu/r/) | Harvard CS50 | [Certificate](https://cs50.harvard.edu/r/certificate/) | Beginner | 7 wk |
+| [Working with Numerical Data](https://developers.google.com/machine-learning/crash-course/numerical-data) | Google MLCC | [Badge](https://developers.google.com/machine-learning/crash-course/numerical-data/test-your-knowledge) | Intermediate | 1h 25m |
+| [Working with Categorical Data](https://developers.google.com/machine-learning/crash-course/categorical-data) | Google MLCC | [Badge](https://developers.google.com/machine-learning/crash-course/categorical-data/test-your-knowledge) | Intermediate | 50m |
+| [Spark Fundamentals I](https://cognitiveclass.ai/courses/what-is-spark) | Cognitive Class | [Badge](https://cognitiveclass.ai/badges/spark) | Intermediate | 4h |
+| [Feature Engineering](https://www.kaggle.com/learn/feature-engineering) | Kaggle (Legacy) | Certificate | Intermediate | 5h |
+| [Time Series](https://www.kaggle.com/learn/time-series) | Kaggle (Legacy) | Certificate | Intermediate | 5h |
+| [Geospatial Analysis](https://www.kaggle.com/learn/geospatial-analysis) | Kaggle (Legacy) | Certificate | Intermediate | 4h |
+| [Data Science Essentials with Python](https://www.netacad.com/courses/data-science-essentials-with-python?courseLang=en-US) | Cisco | [Badge](https://www.credly.com/org/cisco/badge/data-science-essentials-with-python) | Intermediate | 40h |
+| [Get started with data engineering on Azure](https://learn.microsoft.com/en-us/training/paths/get-started-data-engineering/) | Microsoft Learn | Trophy | Intermediate | 56m |
 
-> **Quick Hub Access:** [🟦 IBM](https://cognitiveclass.ai/courses) · [🔴 Cisco](https://www.netacad.com/catalogs/learn) · [🟣 Harvard](https://cs50.harvard.edu/) · [🎓 Kaggle](https://www.kaggle.com/learn)
+[Provider guide](#provider-legend) · [Cisco Networking Academy](https://www.netacad.com/catalogs/learn) · [Cognitive Class](https://cognitiveclass.ai/courses) · [Google ML Crash Course](https://developers.google.com/machine-learning/crash-course) · [CS50](https://cs50.harvard.edu/) · [Kaggle](https://www.kaggle.com/learn) · [Microsoft Learn](https://learn.microsoft.com/en-us/training/browse/) · [Back to top](#-the-free-credential-index)
 
 ---
 
