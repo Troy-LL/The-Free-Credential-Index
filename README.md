@@ -482,6 +482,11 @@ Choose a [current freeCodeCamp exam](https://www.freecodecamp.org/news/christmas
 
 ## 7. Cloud Computing (Azure, AWS, Google Cloud)
 
+> [!TIP]
+> 🌟 **Most Valuable Pick** · **[Getting Started with Storage](https://awseducate.instructure.com/courses/815)**
+>
+> Imagine running a photo archive. **Getting Started with Storage** helps you decide where to keep originals. Follow it with **Getting Started with Compute** to plan how you'll generate thumbnails.
+
 | Provider | 🔗 Credential Name | Difficulty | Est. Time | Free Award |
 | :--- | :--- | :---: | :---: | :--- |
 | 🟨 Google Skills | [Digital Transformation with Google Cloud](https://www.skills.google/course_templates/266) | 🟢 Beginner | 1h 15m | [Badge](https://cloud.google.com/blog/topics/training-certifications/no-cost-google-cloud-skills-boost-for-summer-2023) |
@@ -501,11 +506,36 @@ Choose a [current freeCodeCamp exam](https://www.freecodecamp.org/news/christmas
 
 [Create a free AWS Educate account](https://aws.amazon.com/education/awseducate/) before opening the AWS courses. Each badge requires its own assessment. Azure paths award Learn trophies. The AZ-900 exam is separate. [Live Azure exercises](https://learn.microsoft.com/en-us/training/support/faq) can require a subscription and incur charges.
 
+<details>
+<summary>📚 <strong>Field guide</strong> · See where these 12 credentials can take you</summary>
+
+| Credential | Field | How to use it |
+| :--- | :--- | :--- |
+| Digital Transformation with Google Cloud | Retail operations | Outline how shared stock data could help two shops coordinate customer pickups. |
+| Introduction to Cloud | Arts administration | Compare cloud service models for a small gallery that needs a shared catalog. |
+| Building Cloud Native and Multicloud Applications | Web development | Package a small web service and document how to run it across cloud platforms. |
+| Getting Started with Storage | Digital archiving | Choose storage classes for a photo collection with working copies and seldom requested originals. |
+| Getting Started with Compute | Animation production | Compare compute options for rendering a batch of animation frames overnight. |
+| Getting Started with Networking | Network administration | Draw a network diagram showing how visitors reach a public events website. |
+| Getting Started with Databases | Book distribution | Choose a database for tracking books, shipments and the stores receiving them. |
+| Describe cloud concepts | Business operations | Make a responsibility chart for a team considering a hosted scheduling app. |
+| Describe Azure architecture and services | Exhibition technology | Diagram the Azure services needed to host an online exhibit and store its images. |
+| Describe Azure management and governance | IT administration | Draft an Azure tagging policy that links shared resources to the teams managing them. |
+| Introduction to Containers, Kubernetes, and OpenShift | Software operations | Containerize a small catalog service and describe how Kubernetes would replace a failed instance. |
+| Active Directory Domain Services | School IT | Design directory groups that give faculty and library staff access to their shared folders. |
+
+</details>
+
 [↑ Back to the library](#-the-free-credential-index)
 
 ---
 
 ## 8. Cybersecurity & Ethical Hacking
+
+> [!TIP]
+> 🌟 **Most Valuable Pick** · **[Cisco's Introduction to Cybersecurity](https://www.netacad.com/courses/introduction-to-cybersecurity?courseLang=en-US)**
+>
+> Start with the mistakes that put everyday accounts at risk. Then pick **Endpoint Security** for devices or **Network Defense** for the connections between them.
 
 | Provider | 🔗 Credential Name | Difficulty | Est. Time | Free Award |
 | :--- | :--- | :---: | :---: | :--- |
@@ -526,11 +556,36 @@ Choose a [current freeCodeCamp exam](https://www.freecodecamp.org/news/christmas
 
 For [Fortinet NSE 1, 2, and 3](https://helpdesk.training.fortinet.com/support/solutions/articles/73000524101-are-all-courses-available-online-), pass the online exam included in each free course. Each certification lasts two years.
 
+<details>
+<summary>📚 <strong>Field guide</strong> · See where these 12 credentials can take you</summary>
+
+| Credential | Field | How to use it |
+| :--- | :--- | :--- |
+| Introduction to Cybersecurity (Cisco) | Office administration | Make a pocket guide for spotting and reporting suspicious invoice emails. |
+| Endpoint Security | Library services | Create a security checklist for laptops that patrons can borrow. |
+| Network Defense | Hospitality | Sketch a network that keeps hotel guests separate from front desk computers. |
+| Cyber Threat Management | Incident response | Use sample alerts to reconstruct a timeline for a suspicious account login. |
+| Cybersecurity and Cloud Fundamentals | Photography | Decide who can view, edit, or share a studio’s cloud photo albums. |
+| Introduction to Next Generation Firewall | School IT | Draft a firewall policy that allows classroom video calls but blocks file sharing. |
+| Introduction to Cybersecurity (Harvard CS50) | Community organizing | Plan how club officers can recover a shared account when the treasurer leaves. |
+| Introduction to security, compliance, and identity concepts | Volunteer coordination | Match each volunteer role to the files it needs for an event. |
+| Introduction to Microsoft security solutions | Security operations | Explain how Microsoft Sentinel could group related alerts into one incident. |
+| Ethical Hacker | Security consulting | Turn a fictional security assessment into a list of fixes ranked by urgency. |
+| FortiGate Operator | Network support | Read sample FortiGate logs to explain why a training video was blocked. |
+| Data Privacy Fundamentals | Audience research | Trim a museum visitor survey to collect only what the exhibit team needs. |
+
+</details>
+
 [↑ Back to the library](#-the-free-credential-index)
 
 ---
 
 ## 9. DevOps & Site Reliability Engineering (SRE)
+
+> [!TIP]
+> 🌟 **Most Valuable Pick** · **[Continuous integration with GitHub Actions](https://learn.microsoft.com/en-us/training/modules/github-actions-ci/)**
+>
+> Already have a project on GitHub? Make your tests run on every pull request. Include the test results in your README so contributors can see what passed.
 
 | Provider | 🔗 Credential Name | Difficulty | Est. Time | Free Award |
 | :--- | :--- | :---: | :---: | :--- |
@@ -552,6 +607,28 @@ For [Fortinet NSE 1, 2, and 3](https://helpdesk.training.fortinet.com/support/so
 > **Quick Hub Access** · [🟧 AWS Educate](https://aws.amazon.com/education/awseducate/) · [🔴 Cisco Networking Academy](https://www.netacad.com/catalogs/learn) · [🟦 Cognitive Class](https://cognitiveclass.ai/courses) · [🟨 Google ML Crash Course](https://developers.google.com/machine-learning/crash-course) · [🟩 Microsoft Learn](https://learn.microsoft.com/en-us/training/browse/) · [🔘 Helsinki](https://www.mooc.fi/en/)
 
 For the Linux badges, enroll through Cisco Networking Academy. [NDG’s standalone courses](https://www.netdevgroup.com/online/support/certificates-and-completion) offer the material without the badge. The IBM DevOps certificate covers the full 14-course path. The Kubernetes Operators labs require admin access to a cluster.
+
+<details>
+<summary>📚 <strong>Field guide</strong> · See where these 14 credentials can take you</summary>
+
+| Credential | Field | How to use it |
+| :--- | :--- | :--- |
+| Docker Essentials: A Developer Introduction | Web development | Package a recipe website in Docker so contributors can run it locally. |
+| IBM DevOps and Software Engineering Professional Certificate | Product engineering | Take a bug in a sample booking app from issue report to automated regression test. |
+| Linux Unhatched | Digital archives | Use Linux commands to sort scanned postcards into folders by year. |
+| Getting Started with Cloud Operations | Cloud operations | Design an alert that warns a podcast team when storage runs low. |
+| Automate development tasks by using GitHub Actions | Open source maintenance | Create a GitHub workflow that welcomes contributors on their first pull request. |
+| Build continuous integration workflows by using GitHub Actions | Quality assurance | Run an online shop’s checkout tests whenever a contributor opens a pull request. |
+| Introduction to GitHub | Team collaboration | Open a sample issue, fix a typo on a branch, and request review. |
+| Full Stack Open: CI/CD | Web publishing | Build a pipeline that deploys a magazine site only after its tests pass. |
+| Full Stack Open: Containers | Software development | Use Docker Compose to launch a book catalog and its database together. |
+| Production ML Systems | Retail analytics | Chart weekly forecast errors to spot when a store’s demand model needs retraining. |
+| Kubernetes Operators Intermediate | Platform engineering | Sketch how a Kubernetes operator could keep a demo app running after a restart. |
+| Linux Essentials | Media production | Write a shell script to back up each day’s audio recordings. |
+| Create and publish custom GitHub actions | Technical writing | Create a reusable GitHub action that checks documentation for broken links. |
+| AZ-400: Implement CI with Azure Pipelines and GitHub Actions | Build engineering | Plan a pipeline that tests a desktop app on both Windows and Linux. |
+
+</details>
 
 [↑ Back to the library](#-the-free-credential-index)
 
@@ -611,6 +688,11 @@ For [Google developer badges](https://developers.google.com/profile/help/badges)
 
 ## Bonus: Anthropic AI & Agentic Workflows
 
+> [!TIP]
+> 🌟 **Most Valuable Pick** · **[AI Fluency: Framework and foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations)**
+>
+> Before you build an agent, decide what you'd trust it to do. Try **Introduction to evals** next and write five questions that would catch a bad answer.
+
 | Provider | 🔗 Credential Name | Difficulty | Est. Time | Free Award |
 | :--- | :--- | :---: | :---: | :--- |
 | 🧡 Anthropic | [Claude 101](https://academy.claude.com/courses/claude-101) | 🟢 Beginner | 1h 30m | [Badge](https://academy.claude.com/help/faq) |
@@ -631,6 +713,28 @@ For [Google developer badges](https://developers.google.com/profile/help/badges)
 > **Quick Hub Access** · [🧡 Claude Academy](https://academy.claude.com/courses)
 
 Sign in with a free Claude account and pass the required quizzes. [Claude Academy](https://academy.claude.com/help/faq) also lets you import Skilljar certificates as badges. Running the optional API examples or scheduled tasks can cost money.
+
+<details>
+<summary>📚 <strong>Field guide</strong> · See where these 14 credentials can take you</summary>
+
+| Credential | Field | How to use it |
+| :--- | :--- | :--- |
+| Claude 101 | Event planning | Turn workshop notes into an invitation with Claude, then double-check the dates. |
+| AI Fluency: Framework and foundations | Editorial management | Brief AI on a newsletter draft and assign a human editor to verify claims. |
+| AI capabilities and limitations | Local journalism | Check an AI summary of a council meeting against the published minutes. |
+| AI Fluency for students | Language learning | Ask AI to quiz you on irregular verbs and revisit the ones you miss. |
+| AI Fluency for educators | Teaching | Use AI to adapt a fractions lesson for students who learn best through diagrams. |
+| Building effective human-agent teams (beta) | Customer support | Agree on which tickets an agent can sort and when staff should step in. |
+| AI Fluency for creative work | Creative writing | Compare two revisions of a scene and mark where the narrator's voice changes. |
+| AI Fluency for small businesses | Small business | Draft answers to common shop questions and check them against the return policy. |
+| AI Fluency for nonprofits | Fundraising | Turn a public impact report into a donor update and verify every figure. |
+| AI Fluency for builders | Product design | Give AI a booking form brief and test whether its prototype prevents double bookings. |
+| Build an MCP server | Library technology | Build a local MCP tool that looks up books by ISBN in a sample catalog. |
+| Introduction to evals | Online retail | Compare two prompts by counting how many sample products each categorizes correctly. |
+| Give Claude the right context | Visitor services | Give Claude a trail guide and request page references for each suggested walk. |
+| Claude Code in action | Software maintenance | Draft project rules that let Claude Code run tests but require approval before deleting files. |
+
+</details>
 
 [↑ Back to the library](#-the-free-credential-index)
 
