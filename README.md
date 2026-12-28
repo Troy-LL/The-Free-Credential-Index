@@ -4,7 +4,7 @@
 
 Find tech courses that offer a free certificate, badge, or learning trophy.
 
-![112 listings](https://img.shields.io/badge/Listings-112-blueviolet?style=for-the-badge&logo=academia&logoColor=white)
+![119 listings](https://img.shields.io/badge/Listings-119-blueviolet?style=for-the-badge&logo=academia&logoColor=white)
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-September%202026-brightgreen?style=for-the-badge&logo=googlecalendar&logoColor=white)
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-ff69b4?style=for-the-badge&logo=github&logoColor=white)
 </div>
@@ -18,7 +18,7 @@ Find tech courses that offer a free certificate, badge, or learning trophy.
 | # | Category | Listings |
 |:--|:---------|:-----:|
 | 1 | [🤖 Artificial Intelligence & LLMs](#1-artificial-intelligence--llms) | 10 |
-| 2 | [🧠 Machine Learning & Deep Learning](#2-machine-learning--deep-learning) | 10 |
+| 2 | [🧠 Machine Learning & Deep Learning](#2-machine-learning--deep-learning) | 17 |
 | 3 | [📊 Data Science & Big Data](#3-data-science--big-data) | 17 |
 | 4 | [📈 Data Analytics & Visualization](#4-data-analytics--visualization) | 10 |
 | 5 | [💻 Programming & Software Development](#5-programming--software-development) | 10 |
@@ -115,23 +115,29 @@ For the free Elements of AI certificate, choose **Introduction to AI**. Helsinki
 
 ## 2. Machine Learning & Deep Learning
 
-> [!TIP]
-> **Most Valuable Pick:** 🌟 **Machine Learning with Python** by freeCodeCamp remains a top recommendation for its 300+ hours of rigorous, project-based learning.
+Each [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course) module below has its own quiz badge. Start with linear regression if you know Python and basic algebra.
 
-| Provider | Certification Name | Difficulty | Est. Time | 🔗 Link |
-| :--- | :--- | :---: | :---: | :--- |
-| 🎓 Kaggle | Intro to Machine Learning | 🟢 Beginner | 3h | [kaggle.com/learn/intro-to-machine-learning](https://www.kaggle.com/learn/intro-to-machine-learning) |
-| 🎓 Kaggle | Intermediate Machine Learning | 🟡 Intermediate | 4h | [kaggle.com/learn/intermediate-machine-learning](https://www.kaggle.com/learn/intermediate-machine-learning) |
-| 🎓 Kaggle | Intro to Deep Learning | 🟡 Intermediate | 4h | [kaggle.com/learn/intro-to-deep-learning](https://www.kaggle.com/learn/intro-to-deep-learning) |
-| 🎓 Kaggle | Computer Vision | 🟡 Intermediate | 4h | [kaggle.com/learn/computer-vision](https://www.kaggle.com/learn/computer-vision) |
-| 🟨 Google | Machine Learning Crash Course | 🟡 Intermediate | 15h | [developers.google.com](https://developers.google.com/machine-learning/crash-course) |
-| 💠 fCC | Machine Learning with Python | 🟡 Intermediate | 300h | [freecodecamp.org](https://www.freecodecamp.org/learn/machine-learning-with-python/) |
-| 🟦 IBM | Machine Learning with Python | 🟢 Beginner | 13h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/machine-learning-with-python) |
-| 🟦 IBM | Deep Learning Fundamentals | 🟡 Intermediate | 12h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/introduction-deep-learning) |
-| 🟦 IBM | PyTorch: Tensor, Dataset and Data Augmentation | 🟢 Beginner | 3h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/pytorch-tensor-dataset-and-data-augmentation) |
-| 🔘 DL.AI | LangChain for LLM Applications | 🟡 Intermediate | 5h | [deeplearning.ai](https://www.deeplearning.ai/courses/langchain-for-llm-application-development/) |
+| Course or path | Provider | Free award | Level | Time |
+| :--- | :--- | :--- | :--- | ---: |
+| [Machine Learning with Python](https://cognitiveclass.ai/courses/machine-learning-with-python) | Cognitive Class | [Badge](https://cognitiveclass.ai/badges/machine-learning-python) | Beginner | 20h |
+| [Deep Learning Fundamentals](https://cognitiveclass.ai/courses/introduction-deep-learning) | Cognitive Class | Certificate | Beginner | 3h |
+| [Machine Learning Basics](https://cognitiveclass.ai/learn/machine-learning-basics) | Cognitive Class | Certificate | Beginner | 6h 30m |
+| [Machine Learning with R](https://cognitiveclass.ai/courses/machine-learning-r) | Cognitive Class | Certificate | Beginner | 3h |
+| [Intro to Machine Learning](https://www.kaggle.com/learn/intro-to-machine-learning) | Kaggle | Certificate | Beginner | 3h |
+| [Introduction to machine learning operations (MLOps)](https://learn.microsoft.com/en-us/training/paths/introduction-machine-learn-operations/) | Microsoft Learn | Trophy | Beginner | 1h 58m |
+| [Linear Regression](https://developers.google.com/machine-learning/crash-course/linear-regression) | Google MLCC | [Badge](https://developers.google.com/machine-learning/crash-course/linear-regression/test-your-knowledge) | Intermediate | 1h 20m |
+| [Logistic Regression](https://developers.google.com/machine-learning/crash-course/logistic-regression) | Google MLCC | [Badge](https://developers.google.com/machine-learning/crash-course/logistic-regression/test-your-knowledge) | Intermediate | 35m |
+| [Classification](https://developers.google.com/machine-learning/crash-course/classification) | Google MLCC | [Badge](https://developers.google.com/machine-learning/crash-course/classification/test-your-knowledge) | Intermediate | 1h 10m |
+| [Neural Networks](https://developers.google.com/machine-learning/crash-course/neural-networks) | Google MLCC | [Badge](https://developers.google.com/machine-learning/crash-course/neural-networks/test-your-knowledge) | Intermediate | 1h 15m |
+| [Embeddings](https://developers.google.com/machine-learning/crash-course/embeddings) | Google MLCC | [Badge](https://developers.google.com/machine-learning/crash-course/embeddings/test-your-knowledge) | Intermediate | 45m |
+| [Datasets, Generalization, and Overfitting](https://developers.google.com/machine-learning/crash-course/overfitting) | Google MLCC | [Badge](https://developers.google.com/machine-learning/crash-course/overfitting/test-your-knowledge) | Intermediate | 1h 45m |
+| [Intermediate Machine Learning](https://www.kaggle.com/learn/intermediate-machine-learning) | Kaggle (Legacy) | Certificate | Intermediate | 4h |
+| [Machine Learning Explainability](https://www.kaggle.com/learn/machine-learning-explainability) | Kaggle (Legacy) | Certificate | Intermediate | 4h |
+| [Intro to Game AI and Reinforcement Learning](https://www.kaggle.com/learn/intro-to-game-ai-and-reinforcement-learning) | Kaggle (Legacy) | Certificate | Intermediate | 4h |
+| [Create machine learning models](https://learn.microsoft.com/en-us/training/paths/create-machine-learn-models/) | Microsoft Learn | Trophy | Intermediate | 6h 19m |
+| [Computer Vision Hands-on with PyTorch](https://cognitiveclass.ai/learn/computer-vision-hands-on-with-pytorch) | Cognitive Class | Certificate | Advanced | 7h 45m |
 
-> **Quick Hub Access:** [🟦 IBM](https://cognitiveclass.ai/courses) · [🟨 Google](https://www.skills.google/catalog) · [💠 freeCodeCamp](https://www.freecodecamp.org/learn/) · [🎓 Kaggle](https://www.kaggle.com/learn)
+[Provider guide](#provider-legend) · [Cognitive Class](https://cognitiveclass.ai/courses) · [Google ML Crash Course](https://developers.google.com/machine-learning/crash-course) · [Kaggle](https://www.kaggle.com/learn) · [Microsoft Learn](https://learn.microsoft.com/en-us/training/browse/) · [Back to top](#-the-free-credential-index)
 
 ---
 
