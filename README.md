@@ -4,7 +4,7 @@
 
 Find tech courses that offer a free certificate, badge, or learning trophy.
 
-![131 listings](https://img.shields.io/badge/Listings-131-blueviolet?style=for-the-badge&logo=academia&logoColor=white)
+![133 listings](https://img.shields.io/badge/Listings-133-blueviolet?style=for-the-badge&logo=academia&logoColor=white)
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-September%202026-brightgreen?style=for-the-badge&logo=googlecalendar&logoColor=white)
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-ff69b4?style=for-the-badge&logo=github&logoColor=white)
 </div>
@@ -23,7 +23,7 @@ Find tech courses that offer a free certificate, badge, or learning trophy.
 | 4 | [📈 Data Analytics & Visualization](#4-data-analytics--visualization) | 13 |
 | 5 | [💻 Programming & Software Development](#5-programming--software-development) | 15 |
 | 6 | [🌐 Web Development](#6-web-development-front-end--back-end) | 14 |
-| 7 | [☁️ Cloud Computing](#7-cloud-computing-azure-aws-google-cloud) | 10 |
+| 7 | [☁️ Cloud Computing](#7-cloud-computing-azure-aws-google-cloud) | 12 |
 | 8 | [🔐 Cybersecurity & Ethical Hacking](#8-cybersecurity--ethical-hacking) | 10 |
 | 9 | [⚙️ DevOps & SRE](#9-devops--site-reliability-engineering-sre) | 10 |
 | 10 | [📱 Mobile App Development](#10-mobile-app-development) | 10 |
@@ -246,20 +246,24 @@ Choose a [current freeCodeCamp exam](https://www.freecodecamp.org/news/christmas
 
 ## 7. Cloud Computing (Azure, AWS, Google Cloud)
 
-| Provider | Certification Name | Difficulty | Est. Time | 🔗 Link |
-| :--- | :--- | :---: | :---: | :--- |
-| 🟧 AWS | AWS Cloud Quest: Cloud Practitioner | 🟢 Beginner | 15h | [skillbuilder.aws](https://skillbuilder.aws/learn/FU5WCYVGKY/aws-cloud-quest-cloud-practitioner/) |
-| 🟩 MS | Azure Fundamentals Badge | 🟢 Beginner | 10h | [learn.microsoft.com](https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/) |
-| 🟨 Google | Cloud Computing Foundations | 🟢 Beginner | 32h | [skills.google/paths/36](https://www.skills.google/paths/36) |
-| 🟦 IBM | IBM Cloud Essentials (CC0103EN) | 🟢 Beginner | 6h | [cognitiveclass.ai](https://apps.cognitiveclass.ai/learning/course/course-v1:IBMDeveloperSkillsNetwork+CC0103EN+v3/home) |
-| 🟦 IBM | Serverless Computing (Cloud Functions) | 🟡 Intermediate | 4h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/serverless-computing-using-cloud-functions-developer-i) |
-| 🟦 IBM | Cloud Core | 🟢 Beginner | 5h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/introduction-to-cloud) |
-| 🟦 IBM | Container & Kubernetes Essentials | 🟡 Intermediate | 15h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/kubernetes-course) |
-| 🟦 IBM | Microservices and Serverless | 🟡 Intermediate | 14h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/application-development-using-microservices-and-serverless) |
-| 🟩 MS | Administer Active Directory | 🟡 Intermediate | 6h | [learn.microsoft.com](https://learn.microsoft.com/en-us/training/paths/active-directory-domain-services/) |
-| 🟧 AWS | AWS Getting Started | 🟢 Beginner | 5h | [skillbuilder.aws](https://skillbuilder.aws/category/getstarted?refid=free-steps) |
+[Create a free AWS Educate account](https://aws.amazon.com/education/awseducate/) before opening the AWS courses. Each badge requires its own assessment. Azure paths award Learn trophies. The AZ-900 exam is separate. [Live Azure exercises](https://learn.microsoft.com/en-us/training/support/faq) can require a subscription and incur charges.
 
-> **Quick Hub Access:** [🟦 IBM](https://cognitiveclass.ai/courses) · [🟨 Google](https://www.skills.google/catalog) · [🟩 Microsoft](https://learn.microsoft.com/en-us/training/browse/) · [🟧 AWS](https://skillbuilder.aws)
+| Course or path | Provider | Free award | Level | Time |
+| :--- | :--- | :--- | :--- | ---: |
+| [Digital Transformation with Google Cloud](https://www.skills.google/course_templates/266) | Google Skills | Badge | Beginner | 1h 15m |
+| [Introduction to Cloud](https://cognitiveclass.ai/courses/introduction-to-cloud) | Cognitive Class | Certificate | Beginner | 6h |
+| [Building Cloud Native and Multicloud Applications](https://cognitiveclass.ai/courses/building_cloud_native_and_multicloud_applications) | Cognitive Class | [Badge](https://cognitiveclass.ai/badges/building-cloud-native-and-multicloud-applications) | Beginner | 10h |
+| [Getting Started with Storage](https://awseducate.instructure.com/courses/815) | AWS Educate | [Badge](https://www.credly.com/org/amazon-web-services/badge/aws-educate-getting-started-with-storage-training-b) | Beginner | — |
+| [Getting Started with Compute](https://awseducate.instructure.com/courses/817) | AWS Educate | [Badge](https://www.credly.com/org/amazon-web-services/badge/aws-educate-getting-started-with-compute-training-b) | Beginner | — |
+| [Getting Started with Networking](https://awseducate.instructure.com/courses/866) | AWS Educate | [Badge](https://www.credly.com/org/amazon-web-services/badge/aws-educate-getting-started-with-networking-trainin) | Beginner | — |
+| [Getting Started with Databases](https://awseducate.instructure.com/courses/887) | AWS Educate | [Badge](https://www.credly.com/org/amazon-web-services/badge/aws-educate-getting-started-with-databases-training) | Beginner | — |
+| [Describe cloud concepts](https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/) | Microsoft Learn | Trophy | Beginner | 56m |
+| [Describe Azure architecture and services](https://learn.microsoft.com/en-us/training/paths/azure-fundamentals-describe-azure-architecture-services/) | Microsoft Learn | Trophy | Beginner | 2h 48m |
+| [Describe Azure management and governance](https://learn.microsoft.com/en-us/training/paths/describe-azure-management-governance/) | Microsoft Learn | Trophy | Beginner | 1h 21m |
+| [Introduction to Containers, Kubernetes, and OpenShift](https://cognitiveclass.ai/courses/kubernetes-course) | Cognitive Class | [Badge](https://cognitiveclass.ai/badges/getting-started-with-containers-on-ibm-cloud) | Intermediate | 18h |
+| [Active Directory Domain Services](https://learn.microsoft.com/en-us/training/paths/active-directory-domain-services/) | Microsoft Learn | Trophy | Intermediate | 4h 35m |
+
+[Provider guide](#provider-legend) · [AWS Educate](https://aws.amazon.com/education/awseducate/) · [Cognitive Class](https://cognitiveclass.ai/courses) · [Google Skills](https://www.skills.google/catalog) · [Microsoft Learn](https://learn.microsoft.com/en-us/training/browse/) · [Back to top](#-the-free-credential-index)
 
 ---
 
