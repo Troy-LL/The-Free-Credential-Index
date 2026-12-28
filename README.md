@@ -4,7 +4,7 @@
 
 Find tech courses that offer a free certificate, badge, or learning trophy.
 
-![138 listings](https://img.shields.io/badge/Listings-138-blueviolet?style=for-the-badge&logo=academia&logoColor=white)
+![144 listings](https://img.shields.io/badge/Listings-144-blueviolet?style=for-the-badge&logo=academia&logoColor=white)
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-September%202026-brightgreen?style=for-the-badge&logo=googlecalendar&logoColor=white)
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-ff69b4?style=for-the-badge&logo=github&logoColor=white)
 </div>
@@ -27,7 +27,7 @@ Find tech courses that offer a free certificate, badge, or learning trophy.
 | 8 | [🔐 Cybersecurity & Ethical Hacking](#8-cybersecurity--ethical-hacking) | 12 |
 | 9 | [⚙️ DevOps & SRE](#9-devops--site-reliability-engineering-sre) | 13 |
 | 10 | [📱 Mobile App Development](#10-mobile-app-development) | 10 |
-| ✨ | [🌟 Bonus: Anthropic & Agentic AI](#bonus-anthropic-ai--agentic-workflows) | 5 |
+| ✨ | [🌟 Bonus: Anthropic & Agentic AI](#bonus-anthropic-ai--agentic-workflows) | 11 |
 | 💡 | [Exam discounts and student offers](#exam-discounts-and-student-offers) | — |
 
 ---
@@ -337,15 +337,23 @@ For [Google developer badges](https://developers.google.com/profile/help/badges)
 
 ## Bonus: Anthropic AI & Agentic Workflows
 
-| Provider | Certification Name | Difficulty | Est. Time | 🔗 Link |
-| :--- | :--- | :---: | :---: | :--- |
-| 🧡 Anthropic | Claude 101 | 🟢 Beginner | 1h | [anthropic.skilljar.com/claude-101](https://anthropic.skilljar.com/claude-101) |
-| 🧡 Anthropic | AI Fluency: Framework & Foundations | 🟢 Beginner | 1h | [anthropic.skilljar.com](https://anthropic.skilljar.com/ai-fluency-framework-foundations) |
-| 🧡 Anthropic | Building with the Claude API | 🟡 Intermediate | 8h | [anthropic.skilljar.com](https://anthropic.skilljar.com/claude-with-the-anthropic-api) |
-| 🧡 Anthropic | Intro to Model Context Protocol | 🟡 Intermediate | 3h | [anthropic.skilljar.com](https://anthropic.skilljar.com/introduction-to-model-context-protocol) |
-| 🧡 Anthropic | Claude Code in Action | 🔴 Advanced | 5h | [anthropic.skilljar.com/claude-code-in-action](https://anthropic.skilljar.com/claude-code-in-action) |
+Sign in with a free Claude account and pass the required quizzes. [Claude Academy](https://academy.claude.com/help/faq) also lets you import Skilljar certificates as badges. Running the optional API examples or scheduled tasks can cost money.
 
-> **Quick Hub Access:** [🧡 Anthropic](https://anthropic.skilljar.com/)
+| Course or path | Provider | Free award | Level | Time |
+| :--- | :--- | :--- | :--- | ---: |
+| [Claude 101](https://academy.claude.com/courses/claude-101) | Anthropic | Badge | Beginner | 1h 30m |
+| [AI Fluency: Framework and foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations) | Anthropic | Badge | Beginner | 4h |
+| [AI capabilities and limitations](https://academy.claude.com/courses/ai-capabilities-and-limitations) | Anthropic | Badge | Beginner | 3h 30m |
+| [AI Fluency for students](https://academy.claude.com/courses/ai-fluency-for-students) | Anthropic | Badge | Beginner | 3h |
+| [AI Fluency for educators](https://academy.claude.com/courses/ai-fluency-for-educators) | Anthropic | Badge | Beginner | 1h 30m |
+| [Building effective human-agent teams (beta)](https://academy.claude.com/courses/building-effective-human-agent-teams) | Anthropic | Badge | Beginner | 45m |
+| [AI Fluency for builders](https://academy.claude.com/courses/ai-fluency-for-builders) | Anthropic | Badge | Intermediate | 3h |
+| [Build an MCP server](https://academy.claude.com/courses/build-an-mcp-server) | Anthropic | Badge | Intermediate | 2h 30m |
+| [Introduction to evals](https://academy.claude.com/courses/introduction-to-evals) | Anthropic | Badge | Intermediate | 1h |
+| [Give Claude the right context](https://academy.claude.com/courses/give-claude-the-right-context) | Anthropic | Badge | Intermediate | 2h |
+| [Claude Code in action](https://academy.claude.com/courses/claude-code-in-action) | Anthropic | Badge | Advanced | 1h |
+
+[Provider guide](#provider-legend) · [Claude Academy](https://academy.claude.com/courses) · [Back to top](#-the-free-credential-index)
 
 ---
 
