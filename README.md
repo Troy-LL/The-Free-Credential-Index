@@ -4,7 +4,7 @@
 
 Find tech courses that offer a free certificate, badge, or learning trophy.
 
-![119 listings](https://img.shields.io/badge/Listings-119-blueviolet?style=for-the-badge&logo=academia&logoColor=white)
+![122 listings](https://img.shields.io/badge/Listings-122-blueviolet?style=for-the-badge&logo=academia&logoColor=white)
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-September%202026-brightgreen?style=for-the-badge&logo=googlecalendar&logoColor=white)
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-ff69b4?style=for-the-badge&logo=github&logoColor=white)
 </div>
@@ -20,7 +20,7 @@ Find tech courses that offer a free certificate, badge, or learning trophy.
 | 1 | [🤖 Artificial Intelligence & LLMs](#1-artificial-intelligence--llms) | 10 |
 | 2 | [🧠 Machine Learning & Deep Learning](#2-machine-learning--deep-learning) | 17 |
 | 3 | [📊 Data Science & Big Data](#3-data-science--big-data) | 17 |
-| 4 | [📈 Data Analytics & Visualization](#4-data-analytics--visualization) | 10 |
+| 4 | [📈 Data Analytics & Visualization](#4-data-analytics--visualization) | 13 |
 | 5 | [💻 Programming & Software Development](#5-programming--software-development) | 10 |
 | 6 | [🌐 Web Development](#6-web-development-front-end--back-end) | 10 |
 | 7 | [☁️ Cloud Computing](#7-cloud-computing-azure-aws-google-cloud) | 10 |
@@ -171,20 +171,25 @@ The 30 hours for Data Science Fundamentals include Data Science 101, Data Scienc
 
 ## 4. Data Analytics & Visualization
 
-| Provider | Certification Name | Difficulty | Est. Time | 🔗 Link |
-| :--- | :--- | :---: | :---: | :--- |
-| 💠 fCC | Data Analysis with Python | 🟡 Intermediate | 300h | [freecodecamp.org](https://www.freecodecamp.org/learn/data-analysis-with-python/) |
-| 🎓 Kaggle | Pandas | 🟢 Beginner | 4h | [kaggle.com/learn/pandas](https://www.kaggle.com/learn/pandas) |
-| 🎓 Kaggle | Data Visualization | 🟢 Beginner | 4h | [kaggle.com/learn/data-visualization](https://www.kaggle.com/learn/data-visualization) |
-| 🎓 Kaggle | Intro to SQL | 🟢 Beginner | 3h | [kaggle.com/learn/intro-to-sql](https://www.kaggle.com/learn/intro-to-sql) |
-| 🎓 Kaggle | Advanced SQL | 🟡 Intermediate | 4h | [kaggle.com/learn/advanced-sql](https://www.kaggle.com/learn/advanced-sql) |
-| 🔴 Cisco | Data Analytics Essentials | 🟢 Beginner | 30h | [netacad.com](https://www.netacad.com/courses/data-analytics-essentials) |
-| 🟦 IBM | Data Visualization with Python | 🟡 Intermediate | 18h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/data-visualization-python) |
-| 🟨 Google | Google Analytics Certification (pick exam on Skillshop) | 🟢 Beginner | 5h | [skillshop.withgoogle.com](https://skillshop.withgoogle.com/) |
-| 🟦 IBM | SQL and Relational Databases 101 | 🟢 Beginner | 16h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/learn-sql-relational-databases) |
-| 🎓 Kaggle | Data Cleaning | 🟡 Intermediate | 4h | [kaggle.com/learn/data-cleaning](https://www.kaggle.com/learn/data-cleaning) |
+For Google Analytics, sign in to Skillshop and pass the [certification assessment](https://support.google.com/analytics/answer/15068052?hl=en). The prep courses are optional.
 
-> **Quick Hub Access:** [🟦 IBM](https://cognitiveclass.ai/courses) · [🟨 Google](https://www.skills.google/catalog) · [🔴 Cisco](https://www.netacad.com/catalogs/learn) · [💠 freeCodeCamp](https://www.freecodecamp.org/learn/) · [🎓 Kaggle](https://www.kaggle.com/learn)
+| Course or path | Provider | Free award | Level | Time |
+| :--- | :--- | :--- | :--- | ---: |
+| [Data Visualization with Python](https://cognitiveclass.ai/courses/data-visualization-python) | Cognitive Class | [Badge](https://cognitiveclass.ai/badges/data-visualization-using-python) | Beginner | 10h |
+| [SQL and Relational Databases 101](https://cognitiveclass.ai/courses/learn-sql-relational-databases) | Cognitive Class | Certificate | Beginner | 5h |
+| [Data Analysis with Python](https://cognitiveclass.ai/courses/data-analysis-python) | Cognitive Class | [Badge](https://cognitiveclass.ai/badges/data-analysis-with-python) | Beginner | 15h |
+| [Pandas](https://www.kaggle.com/learn/pandas) | Kaggle | Certificate | Beginner | 4h |
+| [Data Visualization](https://www.kaggle.com/learn/data-visualization) | Kaggle (Legacy) | Certificate | Beginner | 4h |
+| [Intro to SQL](https://www.kaggle.com/learn/intro-to-sql) | Kaggle (Legacy) | Certificate | Beginner | 3h |
+| [Data Analytics Essentials](https://www.netacad.com/courses/data-analytics-essentials?courseLang=en-US) | Cisco | [Badge](https://www.credly.com/org/cisco/badge/data-analytics-essentials) | Beginner | 30h |
+| [Introduction to Databases with SQL](https://cs50.harvard.edu/sql/) | Harvard CS50 | [Certificate](https://cs50.harvard.edu/sql/certificate/) | Beginner | 7 wk |
+| [Prepare and visualize data with Microsoft Power BI](https://learn.microsoft.com/en-us/training/paths/prepare-visualize-data-power-bi/) | Microsoft Learn | Trophy | Beginner | 8h 12m |
+| [Google Analytics Certification](https://skillshop.docebosaas.com/learn/courses/14810/google-analytics-certification) | Google Skillshop | Certification | Intermediate | — |
+| [Advanced SQL](https://www.kaggle.com/learn/advanced-sql) | Kaggle (Legacy) | Certificate | Intermediate | 4h |
+| [Data Cleaning](https://www.kaggle.com/learn/data-cleaning) | Kaggle (Legacy) | Certificate | Intermediate | 4h |
+| [Get started with Microsoft data analytics](https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/) | Microsoft Learn | Trophy | Intermediate | 1h 28m |
+
+[Provider guide](#provider-legend) · [Cisco Networking Academy](https://www.netacad.com/catalogs/learn) · [Cognitive Class](https://cognitiveclass.ai/courses) · [Skillshop](https://skillshop.withgoogle.com/) · [CS50](https://cs50.harvard.edu/) · [Kaggle](https://www.kaggle.com/learn) · [Microsoft Learn](https://learn.microsoft.com/en-us/training/browse/) · [Back to top](#-the-free-credential-index)
 
 ---
 
