@@ -316,20 +316,22 @@ For the Linux badges, enroll through Cisco Networking Academy. [NDG’s standalo
 
 ## 10. Mobile App Development
 
-| Provider | Certification Name | Difficulty | Est. Time | 🔗 Link |
-| :--- | :--- | :---: | :---: | :--- |
-| 🟨 Google | Android Basics with Compose | 🟢 Beginner | 100h | [developer.android.com/courses](https://developer.android.com/courses/android-basics-compose/course) |
-| 🟨 Google | Jetpack Compose for Android Developers | 🟡 Intermediate | 30h | [developer.android.com/courses](https://developer.android.com/courses/jetpack-compose/course) |
-| 🟣 Harvard | CS50's Intro to Game Development | 🟢 Beginner | 60h | [cs50.harvard.edu/games](https://cs50.harvard.edu/games/) |
-| 🟩 MS | Build Mobile Apps with .NET MAUI | 🟢 Beginner | 8h | [learn.microsoft.com](https://learn.microsoft.com/en-us/training/paths/build-apps-with-dotnet-maui/) |
-| 🟨 Google | Android Basics with Compose and Firebase | 🟢 Beginner | 8h | [developer.android.com/courses](https://developer.android.com/courses/android-basics-compose-firebase/course) |
-| 🟨 Google | Build Apps with Flutter | 🟢 Beginner | 2h | [developers.google.com](https://developers.google.com/learn/pathways/intro-to-flutter) |
-| 🟨 Google | Introduction to Programming in Kotlin | 🟢 Beginner | 3h | [developer.android.com/courses](https://developer.android.com/courses/pathways/android-basics-compose-unit-1-pathway-1) |
-| 🟨 Google | Compose Architecture and State | 🟡 Intermediate | 10h | [developer.android.com/courses](https://developer.android.com/courses/pathways/jetpack-compose-for-android-developers-3) |
-| 🟨 Google | Flutter + Firebase Cross-Platform | 🟡 Intermediate | 4h | [developers.google.com](https://developers.google.com/learn/pathways/firebase-flutter-realtime) |
-| 🟨 Google | Material Design for Flutter | 🟢 Beginner | 3h | [developers.google.com](https://developers.google.com/learn/pathways/mdc-flutter) |
+For [Google developer badges](https://developers.google.com/profile/help/badges), sign in and pass the quiz at the end of the linked pathway. Start with **Introduction to programming in Kotlin** for Android or **Build apps with Flutter** for Dart.
 
-> **Quick Hub Access:** [🟨 Google](https://developer.android.com/courses) · [🟩 Microsoft](https://learn.microsoft.com/en-us/training/browse/) · [🟣 Harvard](https://cs50.harvard.edu/)
+| Course or path | Provider | Free award | Level | Time |
+| :--- | :--- | :--- | :--- | ---: |
+| [Introduction to programming in Kotlin](https://developer.android.com/courses/pathways/android-basics-compose-unit-1-pathway-1) | Google | Badge | Beginner | 3h |
+| [Build a basic layout](https://developer.android.com/courses/pathways/android-basics-compose-unit-1-pathway-3) | Google | Badge | Beginner | 3h |
+| [Interacting with UI and state](https://developer.android.com/courses/pathways/android-basics-compose-unit-2-pathway-3) | Google | Badge | Beginner | 7h |
+| [Build apps with Flutter](https://developers.google.com/learn/pathways/intro-to-flutter) | Google | Badge | Beginner | — |
+| [Build mobile and desktop apps with .NET MAUI](https://learn.microsoft.com/en-us/training/paths/build-apps-with-dotnet-maui/) | Microsoft Learn | Trophy | Beginner | 6h 39m |
+| [Full Stack Open: React Native](https://courses.mooc.fi/org/uh-cs/courses/full-stack-open-react-native) | Helsinki | Certificate | Intermediate | — |
+| [Compose essentials](https://developer.android.com/courses/pathways/jetpack-compose-for-android-developers-1) | Google | Badge | Intermediate | — |
+| [Architecture and state](https://developer.android.com/courses/pathways/jetpack-compose-for-android-developers-3) | Google | Badge | Intermediate | — |
+| [Material Design for Flutter](https://developers.google.com/learn/pathways/mdc-flutter) | Google | Badge | Intermediate | — |
+| [Build engaging cross-platform experiences with Firebase and Flutter](https://developers.google.com/learn/pathways/firebase-flutter-realtime) | Google | Badge | Intermediate | — |
+
+[Provider guide](#provider-legend) · [Android](https://developer.android.com/courses) · [Google pathways](https://developers.google.com/learn/pathways) · [Microsoft Learn](https://learn.microsoft.com/en-us/training/browse/) · [Helsinki](https://www.mooc.fi/en/) · [Back to top](#-the-free-credential-index)
 
 ---
 
