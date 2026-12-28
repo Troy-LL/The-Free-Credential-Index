@@ -4,7 +4,7 @@
 
 Find tech courses that offer a free certificate, badge, or learning trophy.
 
-![122 listings](https://img.shields.io/badge/Listings-122-blueviolet?style=for-the-badge&logo=academia&logoColor=white)
+![131 listings](https://img.shields.io/badge/Listings-131-blueviolet?style=for-the-badge&logo=academia&logoColor=white)
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-September%202026-brightgreen?style=for-the-badge&logo=googlecalendar&logoColor=white)
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-ff69b4?style=for-the-badge&logo=github&logoColor=white)
 </div>
@@ -21,8 +21,8 @@ Find tech courses that offer a free certificate, badge, or learning trophy.
 | 2 | [🧠 Machine Learning & Deep Learning](#2-machine-learning--deep-learning) | 17 |
 | 3 | [📊 Data Science & Big Data](#3-data-science--big-data) | 17 |
 | 4 | [📈 Data Analytics & Visualization](#4-data-analytics--visualization) | 13 |
-| 5 | [💻 Programming & Software Development](#5-programming--software-development) | 10 |
-| 6 | [🌐 Web Development](#6-web-development-front-end--back-end) | 10 |
+| 5 | [💻 Programming & Software Development](#5-programming--software-development) | 15 |
+| 6 | [🌐 Web Development](#6-web-development-front-end--back-end) | 14 |
 | 7 | [☁️ Cloud Computing](#7-cloud-computing-azure-aws-google-cloud) | 10 |
 | 8 | [🔐 Cybersecurity & Ethical Hacking](#8-cybersecurity--ethical-hacking) | 10 |
 | 9 | [⚙️ DevOps & SRE](#9-devops--site-reliability-engineering-sre) | 10 |
@@ -195,42 +195,52 @@ For Google Analytics, sign in to Skillshop and pass the [certification assessmen
 
 ## 5. Programming & Software Development
 
-> [!TIP]
-> **Most Valuable Pick:** **CS50 (Harvard)** is widely considered the best programming course ever created—now also free to earn its completion certificate.
+New to programming? Start with Scratch for visual projects or CS50x for a broader introduction. For C#, [complete six Microsoft Learn paths and pass the freeCodeCamp exam](https://www.freecodecamp.org/news/free-microsoft-c-sharp-certification).
 
-| Provider | Certification Name | Difficulty | Est. Time | 🔗 Link |
-| :--- | :--- | :---: | :---: | :--- |
-| 🟣 Harvard | CS50: Intro to Computer Science | 🟢 Beginner | 120h | [cs50.harvard.edu/x](https://cs50.harvard.edu/x/) |
-| 💠 fCC | Scientific Computing with Python | 🟢 Beginner | 300h | [freecodecamp.org](https://www.freecodecamp.org/learn/scientific-computing-with-python/) |
-| 💠 fCC / 🟩 MS | Foundational C# with Microsoft | 🟢 Beginner | 300h | [freecodecamp.org](https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft/) |
-| 🎓 Kaggle | Python | 🟢 Beginner | 5h | [kaggle.com/learn/python](https://www.kaggle.com/learn/python) |
-| 🔴 Cisco | Python Essentials 1 | 🟢 Beginner | 30h | [netacad.com](https://www.netacad.com/courses/python-essentials-1?courseLang=en-US) |
-| 🔴 Cisco | Python Essentials 2 | 🟡 Intermediate | 40h | [netacad.com](https://www.netacad.com/courses/python-essentials-2?courseLang=en-US) |
-| 🔴 Cisco | C++ Essentials 1 | 🟢 Beginner | 70h | [netacad.com](https://www.netacad.com/courses/c-plus-plus-essentials-1?courseLang=en-US) |
-| 🟦 IBM | Python for Data Science | 🟢 Beginner | 18h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/python-for-data-science) |
-| 🟦 IBM | Reactive Architecture: Intro | 🟡 Intermediate | 6h | [cognitiveclass.ai](https://cognitiveclass.ai/courses/reactive-architecture-introduction) |
-| 🟩 MS | Get Started with Java on Azure | 🟢 Beginner | 4h | [learn.microsoft.com](https://learn.microsoft.com/en-us/training/paths/get-started-java-azure/) |
+| Course or path | Provider | Free award | Level | Time |
+| :--- | :--- | :--- | :--- | ---: |
+| [Python for Data Science](https://cognitiveclass.ai/courses/python-for-data-science) | Cognitive Class | [Badge](https://cognitiveclass.ai/badges/python-data-science) | Beginner | 18h |
+| [Reactive Architecture: Introduction to Reactive Systems](https://cognitiveclass.ai/courses/reactive-architecture-introduction) | Cognitive Class | Certificate | Beginner | 5h |
+| [Introduction to Open Source](https://cognitiveclass.ai/courses/introduction-to-open-source) | Cognitive Class | Certificate | Beginner | 4h |
+| [Python](https://www.kaggle.com/learn/python) | Kaggle | Certificate | Beginner | 5h |
+| [Intro to Programming](https://www.kaggle.com/learn/intro-to-programming) | Kaggle | Certificate | Beginner | 5h |
+| [Python Essentials 1](https://www.netacad.com/courses/python-essentials-1?courseLang=en-US) | Cisco | [Badge](https://www.credly.com/org/cisco/badge/python-essentials-1.1) | Beginner | 30h |
+| [C++ Essentials 1](https://www.netacad.com/courses/c-plus-plus-essentials-1?courseLang=en-US) | Cisco | [Badge](https://www.credly.com/org/cisco/badge/c-essentials-1) | Beginner | 42h |
+| [Introduction to Programming with Scratch](https://cs50.harvard.edu/scratch/) | Harvard CS50 | [Certificate](https://cs50.harvard.edu/scratch/certificate/) | Beginner | 9 wk |
+| [Introduction to Programming with Python](https://cs50.harvard.edu/python/) | Harvard CS50 | [Certificate](https://cs50.harvard.edu/python/certificate/) | Beginner | 10 wk |
+| [Introduction to Computer Science](https://cs50.harvard.edu/x/) | Harvard CS50 | [Certificate](https://cs50.harvard.edu/x/certificate/) | Beginner | 11 wk |
+| [Python Programming Fundamentals](https://www.freecodecamp.org/learn/python-programming-fundamentals) | freeCodeCamp | Certification | Beginner | — |
+| [Foundational C# with Microsoft](https://www.freecodecamp.org/learn/foundational-c-sharp-with-microsoft) | freeCodeCamp | [Certification](https://www.freecodecamp.org/news/free-microsoft-c-sharp-certification) | Beginner | 35h |
+| [Full Stack Open: TypeScript](https://courses.mooc.fi/org/uh-cs/courses/full-stack-open-typescript) | Helsinki | Certificate | Intermediate | — |
+| [Python Essentials 2](https://www.netacad.com/courses/python-essentials-2?courseLang=en-US) | Cisco | [Badge](https://www.credly.com/org/cisco/badge/python-essentials-2) | Intermediate | 40h |
+| [Data Structures and Algorithms with Python](https://www.freecodecamp.org/learn/algorithms-and-data-structures) | freeCodeCamp | Certification | Intermediate | — |
 
-> **Quick Hub Access:** [🟦 IBM](https://cognitiveclass.ai/courses) · [🟩 Microsoft](https://learn.microsoft.com/en-us/training/browse/) · [🔴 Cisco](https://www.netacad.com/catalogs/learn) · [🟣 Harvard](https://cs50.harvard.edu/) · [💠 freeCodeCamp](https://www.freecodecamp.org/learn/) · [🎓 Kaggle](https://www.kaggle.com/learn)
+[Provider guide](#provider-legend) · [Cisco Networking Academy](https://www.netacad.com/catalogs/learn) · [Cognitive Class](https://cognitiveclass.ai/courses) · [freeCodeCamp](https://www.freecodecamp.org/learn) · [CS50](https://cs50.harvard.edu/) · [Kaggle](https://www.kaggle.com/learn) · [Helsinki](https://www.mooc.fi/en/) · [Back to top](#-the-free-credential-index)
 
 ---
 
 ## 6. Web Development (Front-end & Back-end)
 
-| Provider | Certification Name | Difficulty | Est. Time | 🔗 Link |
-| :--- | :--- | :---: | :---: | :--- |
-| 💠 fCC | Responsive Web Design | 🟢 Beginner | 300h | [freecodecamp.org](https://www.freecodecamp.org/learn/2022/responsive-web-design/) |
-| 💠 fCC | JS Algorithms & Data Structures | 🟡 Intermediate | 300h | [freecodecamp.org](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/) |
-| 💠 fCC | Front End Development Libraries | 🟡 Intermediate | 300h | [freecodecamp.org](https://www.freecodecamp.org/learn/front-end-development-libraries/) |
-| 💠 fCC | Back End Development and APIs | 🔴 Advanced | 300h | [freecodecamp.org](https://www.freecodecamp.org/learn/back-end-development-and-apis/) |
-| 💠 fCC | Relational Database | 🔴 Advanced | 300h | [freecodecamp.org](https://www.freecodecamp.org/learn/relational-database/) |
-| 🟣 Harvard | Web Programming with Python & JS | 🟡 Intermediate | 60h | [cs50.harvard.edu/web](https://cs50.harvard.edu/web/) |
-| 🟩 MS | Build Web Apps with Blazor | 🟢 Beginner | 5h | [learn.microsoft.com](https://learn.microsoft.com/en-us/training/paths/build-web-apps-with-blazor/) |
-| 💠 fCC | Information Security | 🔴 Advanced | 300h | [freecodecamp.org](https://www.freecodecamp.org/learn/information-security/) |
-| 💠 fCC | Quality Assurance | 🔴 Advanced | 300h | [freecodecamp.org](https://www.freecodecamp.org/learn/quality-assurance/) |
-| 🟩 MS | Build Web Apps with ASP.NET Core | 🟢 Beginner | 3h | [learn.microsoft.com](https://learn.microsoft.com/en-us/training/paths/aspnet-core-web-app/) |
+Choose a [current freeCodeCamp exam](https://www.freecodecamp.org/news/christmas-presents-from-the-freecodecamp-community-to-help-you-crush-it-in-2027/) when you are ready. You can register for one exam every 30 days. For [Full Stack Open](https://fullstackopen.com/en/part0/general_info/), submit exercises to earn the certificate without taking the university exam.
 
-> **Quick Hub Access:** [🟩 Microsoft](https://learn.microsoft.com/en-us/training/browse/) · [🟣 Harvard](https://cs50.harvard.edu/) · [💠 freeCodeCamp](https://www.freecodecamp.org/learn/)
+| Course or path | Provider | Free award | Level | Time |
+| :--- | :--- | :--- | :--- | ---: |
+| [HTML Essentials](https://www.netacad.com/courses/html-essentials?courseLang=en-US) | Cisco | [Badge](https://www.credly.com/org/cisco/badge/html-essentials) | Beginner | 30h |
+| [CSS Essentials](https://www.netacad.com/courses/css-essentials?courseLang=en-US) | Cisco | [Badge](https://www.credly.com/org/cisco/badge/css-essentials) | Beginner | 30h |
+| [JavaScript Essentials 1](https://www.netacad.com/courses/javascript-essentials-1?courseLang=en-US) | Cisco | [Badge](https://www.credly.com/org/cisco/badge/javascript-essentials-1) | Beginner | 40h |
+| [Web Design with HTML, CSS, and JavaScript](https://www.freecodecamp.org/learn/html-css-javascript) | freeCodeCamp | Certification | Beginner | — |
+| [Build web apps with Blazor](https://learn.microsoft.com/en-us/training/paths/build-web-apps-with-blazor/) | Microsoft Learn | Trophy | Beginner | 4h 22m |
+| [Build web apps with ASP.NET Core for beginners](https://learn.microsoft.com/en-us/training/paths/aspnet-core-web-app/) | Microsoft Learn | Trophy | Beginner | 3h |
+| [Full Stack Open](https://fullstackopen.com/en/) | Helsinki | Certificate | Intermediate | — |
+| [Full Stack Open: GraphQL](https://courses.mooc.fi/org/uh-cs/courses/full-stack-open-graphql) | Helsinki | Certificate | Intermediate | — |
+| [Full Stack Open: Relational databases](https://courses.mooc.fi/org/uh-cs/courses/full-stack-open-relational-databases) | Helsinki | Certificate | Intermediate | — |
+| [JavaScript Essentials 2](https://www.netacad.com/courses/javascript-essentials-2?courseLang=en-US) | Cisco | [Badge](https://www.credly.com/org/cisco/badge/javascript-essentials-2) | Intermediate | 50h |
+| [Web Programming with Python and JavaScript](https://cs50.harvard.edu/web/) | Harvard CS50 | [Certificate](https://cs50.harvard.edu/web/certificate/) | Intermediate | 9 wk |
+| [Front-End Development Libraries](https://www.freecodecamp.org/learn/front-end-development-libraries-v9) | freeCodeCamp | Certification | Intermediate | — |
+| [Relational Databases](https://www.freecodecamp.org/learn/relational-databases-v9) | freeCodeCamp | Certification | Intermediate | — |
+| [Back-End Development and APIs](https://www.freecodecamp.org/learn/back-end-development-and-apis-v9) | freeCodeCamp | Certification | Advanced | — |
+
+[Provider guide](#provider-legend) · [Cisco Networking Academy](https://www.netacad.com/catalogs/learn) · [freeCodeCamp](https://www.freecodecamp.org/learn) · [CS50](https://cs50.harvard.edu/) · [Microsoft Learn](https://learn.microsoft.com/en-us/training/browse/) · [Helsinki](https://www.mooc.fi/en/) · [Back to top](#-the-free-credential-index)
 
 ---
 
